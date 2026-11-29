@@ -1135,6 +1135,40 @@
      "summary": "Full text of a ComputerBase article (Plus flagged paywalled)"
     }
    ]
+  },
+  {
+   "description": "PC-WELT — one of Germany's biggest tech magazines (no key): latest tech news, search, stories by topic, topics, software downloads with version metadata & full article text (Plus flagged paywalled).",
+   "name": "pcwelt-mcp",
+   "pypi": "pcwelt-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/pcwelt-mcp",
+   "title": "PC-WELT — latest tech news, search, topics, downloads & article text",
+   "title_de": "PC-WELT — neueste Tech-Meldungen, Suche, Themen, Downloads & Artikeltexte",
+   "tools": [
+    {
+     "name": "pcwelt_latest",
+     "summary": "Latest PC-WELT tech news, newest first"
+    },
+    {
+     "name": "pcwelt_search_news",
+     "summary": "Search PC-WELT news by keyword across the main feed"
+    },
+    {
+     "name": "pcwelt_by_topic",
+     "summary": "Newest PC-WELT stories on one topic"
+    },
+    {
+     "name": "pcwelt_topics",
+     "summary": "Topics in today's PC-WELT main feed, with story counts"
+    },
+    {
+     "name": "pcwelt_downloads",
+     "summary": "Latest software downloads from PC-WELT, with version metadata"
+    },
+    {
+     "name": "pcwelt_get_article",
+     "summary": "Full text of a PC-WELT article (Plus flagged paywalled)"
+    }
+   ]
   }
  ]
 }

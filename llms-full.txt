@@ -1,6 +1,6 @@
 # Germany MCP — full catalog
 
-Generated 2026-11-28T10:36:06Z. 37 read-only MCP servers (191 tools) for German web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-11-29T11:06:46Z. 38 read-only MCP servers (197 tools) for German web services. Every server runs locally with uvx, no API key, no account.
 
 ## bundesliga-mcp
 
@@ -599,3 +599,20 @@ ComputerBase — one of Germany's biggest tech sites (no key): latest tech news,
   - `computerbase_authors`: Authors in today's ComputerBase main feed, with story counts
   - `computerbase_downloads`: Latest software downloads from ComputerBase
   - `computerbase_get_article`: Full text of a ComputerBase article (Plus flagged paywalled)
+
+## pcwelt-mcp
+
+PC-WELT — one of Germany's biggest tech magazines (no key): latest tech news, search, stories by topic, topics, software downloads with version metadata & full article text (Plus flagged paywalled).
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/pcwelt-mcp
+- PyPI: https://pypi.org/project/pcwelt-mcp/
+- Install: `claude mcp add --transport stdio --scope user pcwelt -- uvx pcwelt-mcp`
+- Tools (6):
+
+  - `pcwelt_latest`: Latest PC-WELT tech news, newest first
+  - `pcwelt_search_news`: Search PC-WELT news by keyword across the main feed
+  - `pcwelt_by_topic`: Newest PC-WELT stories on one topic
+  - `pcwelt_topics`: Topics in today's PC-WELT main feed, with story counts
+  - `pcwelt_downloads`: Latest software downloads from PC-WELT, with version metadata
+  - `pcwelt_get_article`: Full text of a PC-WELT article (Plus flagged paywalled)

@@ -221,6 +221,12 @@
       "args": [
         "computerbase-mcp"
       ]
+    },
+    "pcwelt": {
+      "command": "uvx",
+      "args": [
+        "pcwelt-mcp"
+      ]
     }
   }
 }

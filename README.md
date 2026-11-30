@@ -49,6 +49,7 @@ Agents can't use what they can't reach. This catalog gives AI agents live access
 | [faz-mcp](https://github.com/mohammad-abbasi-sh/faz-mcp) | FAZ — Frankfurter Allgemeine Zeitung: latest news, search, stories by section & author, sections & article text | 6 | `uvx faz-mcp==0.1.0` |
 | [computerbase-mcp](https://github.com/mohammad-abbasi-sh/computerbase-mcp) | ComputerBase — one of Germany's biggest tech sites: latest news, search, stories by topic & author, topics, downloads & article text | 8 | `uvx computerbase-mcp==0.1.0` |
 | [pcwelt-mcp](https://github.com/mohammad-abbasi-sh/pcwelt-mcp) | PC-WELT — one of Germany's biggest tech magazines: latest news, search, stories by topic, topics, software downloads & article text | 6 | `uvx pcwelt-mcp==0.1.0` |
+| [swr-mcp](https://github.com/mohammad-abbasi-sh/swr-mcp) | SWR — ARD public broadcaster for Baden-Württemberg & Rheinland-Pfalz: latest news, SWR Aktuell, news by region, search, topics & article text | 7 | `uvx swr-mcp==0.1.0` |
 
 *One new server every day. Each server ships with tests, fixtures and trilingual docs. 38 servers live — and the queue keeps growing (see the build queue).*
 

@@ -1,6 +1,6 @@
 # Germany MCP — full catalog
 
-Generated 2026-11-29T11:06:46Z. 38 read-only MCP servers (197 tools) for German web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-11-30T10:31:25Z. 39 read-only MCP servers (204 tools) for German web services. Every server runs locally with uvx, no API key, no account.
 
 ## bundesliga-mcp
 
@@ -616,3 +616,21 @@ PC-WELT — one of Germany's biggest tech magazines (no key): latest tech news, 
   - `pcwelt_topics`: Topics in today's PC-WELT main feed, with story counts
   - `pcwelt_downloads`: Latest software downloads from PC-WELT, with version metadata
   - `pcwelt_get_article`: Full text of a PC-WELT article (Plus flagged paywalled)
+
+## swr-mcp
+
+SWR — the Südwestrundfunk, ARD public broadcaster for Baden-Württemberg and Rheinland-Pfalz (no key): latest news, SWR Aktuell, news by region, search, stories by topic, topics & full article text (no paywall).
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/swr-mcp
+- PyPI: https://pypi.org/project/swr-mcp/
+- Install: `claude mcp add --transport stdio --scope user swr -- uvx swr-mcp`
+- Tools (7):
+
+  - `swr_latest`: Latest SWR news, newest first
+  - `swr_aktuell`: Latest SWR Aktuell news, newest first
+  - `swr_region`: Latest SWR Aktuell news from one region (Baden-Württemberg or Rheinland-Pfalz)
+  - `swr_search_news`: Search SWR news by keyword across the main feed
+  - `swr_by_topic`: Newest SWR stories on one topic
+  - `swr_topics`: Topics in today's SWR main feed, with story counts
+  - `swr_get_article`: Full text of an SWR article (video pages return a short description)

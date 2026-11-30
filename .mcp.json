@@ -227,6 +227,12 @@
       "args": [
         "pcwelt-mcp"
       ]
+    },
+    "swr": {
+      "command": "uvx",
+      "args": [
+        "swr-mcp"
+      ]
     }
   }
 }

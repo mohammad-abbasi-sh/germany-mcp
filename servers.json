@@ -1169,6 +1169,44 @@
      "summary": "Full text of a PC-WELT article (Plus flagged paywalled)"
     }
    ]
+  },
+  {
+   "description": "SWR — the Südwestrundfunk, ARD public broadcaster for Baden-Württemberg and Rheinland-Pfalz (no key): latest news, SWR Aktuell, news by region, search, stories by topic, topics & full article text (no paywall).",
+   "name": "swr-mcp",
+   "pypi": "swr-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/swr-mcp",
+   "title": "SWR — latest news, regions, topics & article text",
+   "title_de": "SWR — neueste Meldungen, Regionen, Themen & Artikeltexte",
+   "tools": [
+    {
+     "name": "swr_latest",
+     "summary": "Latest SWR news, newest first"
+    },
+    {
+     "name": "swr_aktuell",
+     "summary": "Latest SWR Aktuell news, newest first"
+    },
+    {
+     "name": "swr_region",
+     "summary": "Latest SWR Aktuell news from one region (Baden-Württemberg or Rheinland-Pfalz)"
+    },
+    {
+     "name": "swr_search_news",
+     "summary": "Search SWR news by keyword across the main feed"
+    },
+    {
+     "name": "swr_by_topic",
+     "summary": "Newest SWR stories on one topic"
+    },
+    {
+     "name": "swr_topics",
+     "summary": "Topics in today's SWR main feed, with story counts"
+    },
+    {
+     "name": "swr_get_article",
+     "summary": "Full text of an SWR article (video pages return a short description)"
+    }
+   ]
   }
  ]
 }

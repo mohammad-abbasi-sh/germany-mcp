@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101A36">
 <title>Germany MCP — Connect AI to the World</title>
-<meta name="description" content="Germany MCP: the complete reference for unofficial read-only MCP servers for German web services — 39 servers, 204 tools, in English, Deutsch and فارسی.">
+<meta name="description" content="Germany MCP: the complete reference for unofficial read-only MCP servers for German web services — 40 servers, 210 tools, in English, Deutsch and فارسی.">
 <link rel="canonical" href="https://mohammad-abbasi-sh.github.io/germany-mcp/">
 <link rel="icon" href="favicon.ico">
 <link rel="alternate" hreflang="fa" href="#/fa/">
@@ -13,7 +13,7 @@
 <link rel="alternate" hreflang="x-default" href="#/en/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Germany MCP — Connect AI to the World">
-<meta property="og:description" content="Unofficial read-only MCP servers for German web services: football, news, media, weather, transport and open data. 39 servers, 204 tools. English, Deutsch, فارسی.">
+<meta property="og:description" content="Unofficial read-only MCP servers for German web services: football, news, media, weather, transport and open data. 40 servers, 210 tools. English, Deutsch, فارسی.">
 <meta property="og:image" content="https://mohammad-abbasi-sh.github.io/germany-mcp/og-image.png">
 <meta name="twitter:image" content="https://mohammad-abbasi-sh.github.io/germany-mcp/og-image.png">
 <meta property="og:locale" content="fa_IR">
@@ -21,12 +21,12 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Germany MCP — Connect AI to the World">
-<meta name="twitter:description" content="Unofficial read-only MCP servers for German web services. 39 servers, 204 tools. EN / DE / FA.">
+<meta name="twitter:description" content="Unofficial read-only MCP servers for German web services. 40 servers, 210 tools. EN / DE / FA.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Germany MCP","alternateName":"Germany MCP Catalog","url":"https://mohammad-abbasi-sh.github.io/germany-mcp/","inLanguage":["fa","de","en"],"description":"Unofficial read-only MCP servers for German web services: 39 servers, 204 tools.","creator":{"@type":"Person","name":"Mohammad Abbasi","url":"https://github.com/mohammad-abbasi-sh"},"potentialAction":{"@type":"SearchAction","target":"https://mohammad-abbasi-sh.github.io/germany-mcp/#/en/ask/{search_term_string}","query-input":"required name=search_term_string"}}
+{"@context":"https://schema.org","@type":"WebSite","name":"Germany MCP","alternateName":"Germany MCP Catalog","url":"https://mohammad-abbasi-sh.github.io/germany-mcp/","inLanguage":["fa","de","en"],"description":"Unofficial read-only MCP servers for German web services: 40 servers, 210 tools.","creator":{"@type":"Person","name":"Mohammad Abbasi","url":"https://github.com/mohammad-abbasi-sh"},"potentialAction":{"@type":"SearchAction","target":"https://mohammad-abbasi-sh.github.io/germany-mcp/#/en/ask/{search_term_string}","query-input":"required name=search_term_string"}}
 </script>
 <script id="ld-dynamic" type="application/ld+json">{}</script>
 <style>
@@ -1209,6 +1209,21 @@ const SERVERS = [
    {n:"swr_by_topic",s:"Newest SWR stories on one topic",sf:"تازه‌ترین مقاله‌های SWR در یک موضوع",st:"Neueste SWR-Artikel zu einem Thema"},
    {n:"swr_topics",s:"Topics in today's SWR main feed, with story counts",sf:"موضوع‌های فید اصلی امروز SWR با تعداد مقاله‌ها",st:"Themen des heutigen SWR-Hauptfeeds mit Artikelzahlen"},
    {n:"swr_get_article",s:"Full text of an SWR article (video pages return a short description)",sf:"متن کامل یک مقالهٔ SWR (صفحات ویدیو توضیح کوتاه دارند)",st:"Volltext eines SWR-Artikels (Videoseiten haben eine kurze Beschreibung)"}
+  ]},
+{ id:"rbb-mcp", cat:"news", color:"#E2001A", letter:"📻", featured:false, added:40,
+  title:"rbb24 — latest news, regions, sections & article text",
+  title_de:"rbb24 — neueste Meldungen, Regionen, Rubriken & Artikeltexte",
+  desc:"rbb24 — the Rundfunk Berlin-Brandenburg, ARD public broadcaster for Berlin and Brandenburg (no key): latest news, news by region, news by section, search, sections directory & full article text (no paywall).",
+  desc_fa:"rbb24 — روندفونک برلین-براندنبورگ، رسانهٔ عمومی ARD برای برلین و براندنبورگ (بدون کلید): تازه‌ترین خبرها، خبرها بر اساس منطقه، خبرها بر اساس بخش، جست‌وجوی کلیدواژه، فهرست بخش‌ها و منطقه‌ها و متن کامل مقالات (بدون دیوار پرداخت).",
+  desc_de:"rbb24 — der Rundfunk Berlin-Brandenburg, ARD-Sender für Berlin und Brandenburg (kein Schlüssel): neueste Meldungen, Nachrichten nach Region, Nachrichten nach Rubrik, Stichwortsuche, Rubriken- und Regionenverzeichnis und Artikeltexte (keine Paywall).",
+  repo:"https://github.com/mohammad-abbasi-sh/rbb-mcp", pypi:"rbb-mcp",
+  tools:[
+   {n:"rbb_latest",s:"Latest rbb24 news, newest first",sf:"تازه‌ترین خبرهای rbb24، جدیدترین اول",st:"Neueste rbb24-Meldungen, neueste zuerst"},
+   {n:"rbb_region",s:"Latest rbb24 news from one region (Berlin or Brandenburg)",sf:"تازه‌ترین خبرهای rbb24 از یک منطقه (برلین یا براندنبورگ)",st:"Neueste rbb24-Meldungen aus einer Region (Berlin oder Brandenburg)"},
+   {n:"rbb_section",s:"Latest rbb24 news from one section (politik, sport, kultur, wirtschaft, panorama)",sf:"تازه‌ترین خبرهای rbb24 از یک بخش (سیاست، ورزش، فرهنگ، اقتصاد، پانوراما)",st:"Neueste rbb24-Meldungen aus einer Rubrik (Politik, Sport, Kultur, Wirtschaft, Panorama)"},
+   {n:"rbb_search_news",s:"Search rbb24 news by keyword across the main + section feeds",sf:"جست‌وجوی خبرهای rbb24 با کلیدواژه در فید اصلی و فیدهای بخشی",st:"Nachrichtensuche nach Stichwort im rbb24-Hauptfeed und den Rubriken-Feeds"},
+   {n:"rbb_sections",s:"The rbb24 sections and regions with their official RSS feed URLs",sf:"بخش‌ها و منطقه‌های rbb24 با آدرس فیدهای رسمی RSS آن‌ها",st:"Die rbb24-Rubriken und Regionen mit ihren offiziellen RSS-Feed-URLs"},
+   {n:"rbb_get_article",s:"Full text of an rbb24 article (video pages return a short description)",sf:"متن کامل یک مقالهٔ rbb24 (صفحات ویدیو توضیح کوتاه دارند)",st:"Volltext eines rbb24-Artikels (Videoseiten haben eine kurze Beschreibung)"}
   ]}
 ];
 const TOTAL_TOOLS = SERVERS.reduce((a,s)=>a+s.tools.length,0);
@@ -1538,7 +1553,7 @@ fa:{
  about_title:"دربارهٔ Germany MCP", about_sub:"یک کاتالوگ مستقل و متن‌باز — مرجع کامل سرورهای MCP آلمان.",
  about_mission_t:"مأموریت ما", about_mission_d:"ساختن مرجع کامل و قابل‌اعتماد برای سرویس‌های وب آلمان: هر سرویس مهم یک سرور MCP فقط‌خواندنی، سه‌زبانه و آزمایش‌شده داشته باشد — بدون ادعای تأییدنشده و بدون دادهٔ ساختگی.",
  about_builder_t:"سازنده", about_builder_d:"محمد عباسی — مدیر سئو و محصول در بن‌باما، و سازندهٔ ابزارهای متن‌باز برای اکوسیستم Claude. این کاتالوگ یک مرجع کامل است، نه مجموعه‌ای از نمونه‌کارها.",
- about_catalog_t:"کاتالوگ", about_catalog_d:"۳۹ سرور، ۲۰۴ ابزار، همه فقط‌خواندنی. کد همهٔ سرورها در گیت‌هاب است و هر سرور با تست‌های واقعی تأیید شده است.",
+ about_catalog_t:"کاتالوگ", about_catalog_d:"۴۰ سرور، ۲۱۰ ابزار، همه فقط‌خواندنی. کد همهٔ سرورها در گیت‌هاب است و هر سرور با تست‌های واقعی تأیید شده است.",
  contact_title:"تماس با ما", contact_sub:"برای سؤال، پیشنهاد یا گزارش مشکل از راه‌های زیر استفاده کن — پیام مستقیم به گیت‌هاب می‌رسد.", contact_gh_issue:"ثبت Issue در گیت‌هاب", contact_gh_profile:"پروفایل گیت‌هاب",
  dash_go:"رفتن به بازارچه",
  fav_title:"علاقه‌مندی‌ها", fav_sub:"سرورها و مهارت‌هایی که ستاره‌دار کرده‌ای — در همین مرورگر ذخیره می‌شوند.",
@@ -1655,7 +1670,7 @@ de:{
  about_title:"Über Germany MCP", about_sub:"Ein unabhängiger Open-Source-Katalog — die vollständige Referenz für Deutschland-MCP-Server.",
  about_mission_t:"Unsere Mission", about_mission_d:"Die vollständige, vertrauenswürdige Referenz für deutsche Webdienste zu bauen: Jeder wichtige Dienst bekommt einen Nur-Lesen-, dreisprachigen und getesteten MCP-Server — keine ungeprüften Behauptungen und keine erfundenen Daten.",
  about_builder_t:"Der Erbauer", about_builder_d:"Mohammad Abbasi — SEO- und Produktmanager bei Bonbama und Erbauer von Open-Source-Tools für das Claude-Ökosystem. Dieser Katalog ist eine vollständige Referenz, kein Schaufenster.",
- about_catalog_t:"Der Katalog", about_catalog_d:"39 Server, 204 Tools — alle nur lesbar. Der Code aller Server ist auf GitHub, und jeder Server wurde mit echten Tests geprüft.",
+ about_catalog_t:"Der Katalog", about_catalog_d:"40 Server, 210 Tools — alle nur lesbar. Der Code aller Server ist auf GitHub, und jeder Server wurde mit echten Tests geprüft.",
  contact_title:"Kontakt", contact_sub:"Für Fragen, Vorschläge oder Fehlermeldungen nutze die Links unten — deine Nachricht geht direkt an GitHub.",
  contact_gh_issue:"Issue auf GitHub öffnen", contact_gh_profile:"GitHub-Profil",
  dash_go:"Zum Marktplatz",
@@ -1775,7 +1790,7 @@ en:{
  about_title:"About Germany MCP", about_sub:"An independent, open-source catalog — the complete reference for Germany MCP servers.",
  about_mission_t:"Our mission", about_mission_d:"To build the complete, trustworthy reference for German web services: every major service gets a read-only, trilingual, tested MCP server — no unverified claims and no fabricated data.",
  about_builder_t:"The builder", about_builder_d:"Mohammad Abbasi — SEO and Product Manager at Bonbama, and builder of open-source tools for the Claude ecosystem. This catalog is a complete reference, not a showcase.",
- about_catalog_t:"The catalog", about_catalog_d:"39 servers, 204 tools — all read-only. Every server's code is on GitHub and each server is verified with real tests.",
+ about_catalog_t:"The catalog", about_catalog_d:"40 servers, 210 tools — all read-only. Every server's code is on GitHub and each server is verified with real tests.",
  contact_title:"Contact Us", contact_sub:"For questions, suggestions or bug reports, use the links below — your message goes straight to GitHub.", contact_gh_issue:"Open an issue on GitHub", contact_gh_profile:"GitHub profile",
  dash_go:"Go to marketplace",
  fav_title:"Favorites", fav_sub:"Servers and skills you starred — stored in this browser.",
@@ -3011,7 +3026,7 @@ en:{
 function nt(k){ const d = NT[state.lang]||NT.en; return d[k]!==undefined?d[k]:(NT.en[k]!==undefined?NT.en[k]:k); }
 
 /* ================= PORT 2026-11-18 — new features (no-backend) ================= */
-const BUILD_DATE = "2026-11-30";
+const BUILD_DATE = "2026-12-01";
 const REPO_URL = "https://github.com/mohammad-abbasi-sh/germany-mcp";
 const SITE_URL = "https://mohammad-abbasi-sh.github.io/germany-mcp/";
 function isOfficial(s){ return /official|api/i.test(s.desc||""); }

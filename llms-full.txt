@@ -1,6 +1,6 @@
 # Germany MCP — full catalog
 
-Generated 2026-11-30T10:31:25Z. 39 read-only MCP servers (204 tools) for German web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-12-01T10:36:33Z. 40 read-only MCP servers (210 tools) for German web services. Every server runs locally with uvx, no API key, no account.
 
 ## bundesliga-mcp
 
@@ -634,3 +634,20 @@ SWR — the Südwestrundfunk, ARD public broadcaster for Baden-Württemberg and 
   - `swr_by_topic`: Newest SWR stories on one topic
   - `swr_topics`: Topics in today's SWR main feed, with story counts
   - `swr_get_article`: Full text of an SWR article (video pages return a short description)
+
+## rbb-mcp
+
+rbb24 — the Rundfunk Berlin-Brandenburg, ARD public broadcaster for Berlin and Brandenburg (no key): latest news, news by region, news by section, search, sections directory & full article text (no paywall).
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/rbb-mcp
+- PyPI: https://pypi.org/project/rbb-mcp/
+- Install: `claude mcp add --transport stdio --scope user rbb -- uvx rbb-mcp`
+- Tools (6):
+
+  - `rbb_latest`: Latest rbb24 news, newest first
+  - `rbb_region`: Latest rbb24 news from one region (Berlin or Brandenburg)
+  - `rbb_section`: Latest rbb24 news from one section (politik, sport, kultur, wirtschaft, panorama)
+  - `rbb_search_news`: Search rbb24 news by keyword across the main + section feeds
+  - `rbb_sections`: The rbb24 sections and regions with their official RSS feed URLs
+  - `rbb_get_article`: Full text of an rbb24 article (video pages return a short description)

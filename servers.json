@@ -1207,6 +1207,40 @@
      "summary": "Full text of an SWR article (video pages return a short description)"
     }
    ]
+  },
+  {
+   "description": "rbb24 — the Rundfunk Berlin-Brandenburg, ARD public broadcaster for Berlin and Brandenburg (no key): latest news, news by region, news by section, search, sections directory & full article text (no paywall).",
+   "name": "rbb-mcp",
+   "pypi": "rbb-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/rbb-mcp",
+   "title": "rbb24 — latest news, regions, sections & article text",
+   "title_de": "rbb24 — neueste Meldungen, Regionen, Rubriken & Artikeltexte",
+   "tools": [
+    {
+     "name": "rbb_latest",
+     "summary": "Latest rbb24 news, newest first"
+    },
+    {
+     "name": "rbb_region",
+     "summary": "Latest rbb24 news from one region (Berlin or Brandenburg)"
+    },
+    {
+     "name": "rbb_section",
+     "summary": "Latest rbb24 news from one section (politik, sport, kultur, wirtschaft, panorama)"
+    },
+    {
+     "name": "rbb_search_news",
+     "summary": "Search rbb24 news by keyword across the main + section feeds"
+    },
+    {
+     "name": "rbb_sections",
+     "summary": "The rbb24 sections and regions with their official RSS feed URLs"
+    },
+    {
+     "name": "rbb_get_article",
+     "summary": "Full text of an rbb24 article (video pages return a short description)"
+    }
+   ]
   }
  ]
 }

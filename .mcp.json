@@ -233,6 +233,12 @@
       "args": [
         "swr-mcp"
       ]
+    },
+    "rbb": {
+      "command": "uvx",
+      "args": [
+        "rbb-mcp"
+      ]
     }
   }
 }

@@ -1241,6 +1241,40 @@
      "summary": "Full text of an rbb24 article (video pages return a short description)"
     }
    ]
+  },
+  {
+   "description": "merkur.de — the Münchner Merkur, big Bavarian regional daily (Ippen group) (no key): latest news, news by section, search, news by author, sections directory & full article text.",
+   "name": "merkur-mcp",
+   "pypi": "merkur-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/merkur-mcp",
+   "title": "merkur.de — latest news, sections, search, authors & article text",
+   "title_de": "merkur.de — neueste Meldungen, Rubriken, Suche, Autoren & Artikeltexte",
+   "tools": [
+    {
+     "name": "merkur_latest",
+     "summary": "Latest merkur.de news, newest first"
+    },
+    {
+     "name": "merkur_section",
+     "summary": "Latest merkur.de news from one section (politik, lokales, sport, bayern, deutschland, welt, wirtschaft, boulevard, verbraucher, leben, wissen)"
+    },
+    {
+     "name": "merkur_search_news",
+     "summary": "Search merkur.de news by keyword across the main + section feeds"
+    },
+    {
+     "name": "merkur_by_author",
+     "summary": "Latest merkur.de news by one author across the main + section feeds"
+    },
+    {
+     "name": "merkur_sections",
+     "summary": "The merkur.de sections with their official RSS feed URLs"
+    },
+    {
+     "name": "merkur_get_article",
+     "summary": "Full text of a merkur.de article (paywalled pages return teaser only)"
+    }
+   ]
   }
  ]
 }

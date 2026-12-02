@@ -51,8 +51,9 @@ Agents can't use what they can't reach. This catalog gives AI agents live access
 | [pcwelt-mcp](https://github.com/mohammad-abbasi-sh/pcwelt-mcp) | PC-WELT — one of Germany's biggest tech magazines: latest news, search, stories by topic, topics, software downloads & article text | 6 | `uvx pcwelt-mcp==0.1.0` |
 | [swr-mcp](https://github.com/mohammad-abbasi-sh/swr-mcp) | SWR — ARD public broadcaster for Baden-Württemberg & Rheinland-Pfalz: latest news, SWR Aktuell, news by region, search, topics & article text | 7 | `uvx swr-mcp==0.1.0` |
 | [rbb-mcp](https://github.com/mohammad-abbasi-sh/rbb-mcp) | rbb24 — ARD public broadcaster for Berlin & Brandenburg: latest news, news by region, news by section, search & article text | 6 | `uvx rbb-mcp==0.1.0` |
+| [merkur-mcp](https://github.com/mohammad-abbasi-sh/merkur-mcp) | merkur.de — Münchner Merkur, big Bavarian regional daily: latest news, news by section, search, news by author & article text | 6 | `uvx merkur-mcp==0.1.0` |
 
-*One new server every day. Each server ships with tests, fixtures and trilingual docs. 40 servers live — and the queue keeps growing (see the build queue).*
+*One new server every day. Each server ships with tests, fixtures and trilingual docs. 41 servers live — and the queue keeps growing (see the build queue).*
 
 ## For AI agents
 

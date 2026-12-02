@@ -239,6 +239,12 @@
       "args": [
         "rbb-mcp"
       ]
+    },
+    "merkur": {
+      "command": "uvx",
+      "args": [
+        "merkur-mcp"
+      ]
     }
   }
 }

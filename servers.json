@@ -1275,6 +1275,40 @@
      "summary": "Full text of a merkur.de article (paywalled pages return teaser only)"
     }
    ]
+  },
+  {
+   "description": "fr.de — Frankfurter Rundschau, Frankfurt-based national daily (Ippen group) (no key): latest news, news by section, search, news by author, sections directory & full article text.",
+   "name": "fr-mcp",
+   "pypi": "fr-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/fr-mcp",
+   "title": "fr.de — latest news, sections, search, authors & article text",
+   "title_de": "fr.de — neueste Meldungen, Rubriken, Suche, Autoren & Artikeltexte",
+   "tools": [
+    {
+     "name": "fr_latest",
+     "summary": "Latest fr.de news, newest first"
+    },
+    {
+     "name": "fr_section",
+     "summary": "Latest fr.de news from one section (politik, wirtschaft, sport, kultur, hessen, frankfurt, verbraucher, wissen, panorama, ratgeber, meinung, eintracht-frankfurt)"
+    },
+    {
+     "name": "fr_search_news",
+     "summary": "Search fr.de news by keyword across the main + section feeds"
+    },
+    {
+     "name": "fr_by_author",
+     "summary": "Latest fr.de news by one author across the main + section feeds"
+    },
+    {
+     "name": "fr_sections",
+     "summary": "The fr.de sections with their official RSS feed URLs"
+    },
+    {
+     "name": "fr_get_article",
+     "summary": "Full text of a fr.de article (paywalled pages return teaser only)"
+    }
+   ]
   }
  ]
 }

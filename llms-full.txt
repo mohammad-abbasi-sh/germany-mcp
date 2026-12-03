@@ -1,6 +1,6 @@
 # Germany MCP — full catalog
 
-Generated 2026-12-02T10:32:02Z. 41 read-only MCP servers (216 tools) for German web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-12-03T10:36:28Z. 42 read-only MCP servers (222 tools) for German web services. Every server runs locally with uvx, no API key, no account.
 
 ## bundesliga-mcp
 
@@ -668,3 +668,20 @@ merkur.de — the Münchner Merkur, big Bavarian regional daily (Ippen group) (n
   - `merkur_by_author`: Latest merkur.de news by one author across the main + section feeds
   - `merkur_sections`: The merkur.de sections with their official RSS feed URLs
   - `merkur_get_article`: Full text of a merkur.de article (paywalled pages return teaser only)
+
+## fr-mcp
+
+fr.de — Frankfurter Rundschau, Frankfurt-based national daily (Ippen group) (no key): latest news, news by section, search, news by author, sections directory & full article text.
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/fr-mcp
+- PyPI: https://pypi.org/project/fr-mcp/
+- Install: `claude mcp add --transport stdio --scope user fr -- uvx fr-mcp`
+- Tools (6):
+
+  - `fr_latest`: Latest fr.de news, newest first
+  - `fr_section`: Latest fr.de news from one section (politik, wirtschaft, sport, kultur, hessen, frankfurt, verbraucher, wissen, panorama, ratgeber, meinung, eintracht-frankfurt)
+  - `fr_search_news`: Search fr.de news by keyword across the main + section feeds
+  - `fr_by_author`: Latest fr.de news by one author across the main + section feeds
+  - `fr_sections`: The fr.de sections with their official RSS feed URLs
+  - `fr_get_article`: Full text of a fr.de article (paywalled pages return teaser only)

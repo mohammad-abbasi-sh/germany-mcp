@@ -245,6 +245,12 @@
       "args": [
         "merkur-mcp"
       ]
+    },
+    "fr": {
+      "command": "uvx",
+      "args": [
+        "fr-mcp"
+      ]
     }
   }
 }

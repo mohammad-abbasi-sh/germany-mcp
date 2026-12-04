@@ -1,6 +1,6 @@
 # Germany MCP — full catalog
 
-Generated 2026-12-03T10:36:28Z. 42 read-only MCP servers (222 tools) for German web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-12-04T10:54:51Z. 43 read-only MCP servers (228 tools) for German web services. Every server runs locally with uvx, no API key, no account.
 
 ## bundesliga-mcp
 
@@ -685,3 +685,20 @@ fr.de — Frankfurter Rundschau, Frankfurt-based national daily (Ippen group) (n
   - `fr_by_author`: Latest fr.de news by one author across the main + section feeds
   - `fr_sections`: The fr.de sections with their official RSS feed URLs
   - `fr_get_article`: Full text of a fr.de article (paywalled pages return teaser only)
+
+## tz-mcp
+
+tz.de — Münchner tz, Munich tabloid (Ippen group) (no key): latest news, news by section, search, news by author, sections directory & full article text.
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/tz-mcp
+- PyPI: https://pypi.org/project/tz-mcp/
+- Install: `claude mcp add --transport stdio --scope user tz -- uvx tz-mcp`
+- Tools (6):
+
+  - `tz_latest`: Latest tz.de news, newest first
+  - `tz_section`: Latest tz.de news from one section (politik, sport, muenchen, bayern, deutschland, welt, wirtschaft, stars, tv, digital, gesundheit, reise, geld, meinung, verbraucher, auto)
+  - `tz_search_news`: Search tz.de news by keyword across the main + section feeds
+  - `tz_by_author`: Latest tz.de news by one author across the main + section feeds
+  - `tz_sections`: The tz.de sections with their official RSS feed URLs
+  - `tz_get_article`: Full text of a tz.de article (paywalled pages return teaser only)

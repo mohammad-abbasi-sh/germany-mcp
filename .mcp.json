@@ -251,6 +251,12 @@
       "args": [
         "fr-mcp"
       ]
+    },
+    "tz": {
+      "command": "uvx",
+      "args": [
+        "tz-mcp"
+      ]
     }
   }
 }

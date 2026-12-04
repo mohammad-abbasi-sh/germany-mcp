@@ -1309,6 +1309,40 @@
      "summary": "Full text of a fr.de article (paywalled pages return teaser only)"
     }
    ]
+  },
+  {
+   "description": "tz.de — Münchner tz, Munich tabloid (Ippen group) (no key): latest news, news by section, search, news by author, sections directory & full article text.",
+   "name": "tz-mcp",
+   "pypi": "tz-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/tz-mcp",
+   "title": "tz.de — latest news, sections, search, authors & article text",
+   "title_de": "tz.de — neueste Meldungen, Rubriken, Suche, Autoren & Artikeltexte",
+   "tools": [
+    {
+     "name": "tz_latest",
+     "summary": "Latest tz.de news, newest first"
+    },
+    {
+     "name": "tz_section",
+     "summary": "Latest tz.de news from one section (politik, sport, muenchen, bayern, deutschland, welt, wirtschaft, stars, tv, digital, gesundheit, reise, geld, meinung, verbraucher, auto)"
+    },
+    {
+     "name": "tz_search_news",
+     "summary": "Search tz.de news by keyword across the main + section feeds"
+    },
+    {
+     "name": "tz_by_author",
+     "summary": "Latest tz.de news by one author across the main + section feeds"
+    },
+    {
+     "name": "tz_sections",
+     "summary": "The tz.de sections with their official RSS feed URLs"
+    },
+    {
+     "name": "tz_get_article",
+     "summary": "Full text of a tz.de article (paywalled pages return teaser only)"
+    }
+   ]
   }
  ]
 }

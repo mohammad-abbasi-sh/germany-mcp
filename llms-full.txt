@@ -1,6 +1,6 @@
 # Germany MCP — full catalog
 
-Generated 2026-12-04T10:54:51Z. 43 read-only MCP servers (228 tools) for German web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-12-05T10:50:27Z. 44 read-only MCP servers (234 tools) for German web services. Every server runs locally with uvx, no API key, no account.
 
 ## bundesliga-mcp
 
@@ -702,3 +702,20 @@ tz.de — Münchner tz, Munich tabloid (Ippen group) (no key): latest news, news
   - `tz_by_author`: Latest tz.de news by one author across the main + section feeds
   - `tz_sections`: The tz.de sections with their official RSS feed URLs
   - `tz_get_article`: Full text of a tz.de article (paywalled pages return teaser only)
+
+## stadt-bremerhaven-mcp
+
+stadt-bremerhaven.de — Caschys Blog, the German tech blog by Carsten Knobloch since 2005 (no key): latest news, news by topic, search, news by author, topics directory & full article text.
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/stadt-bremerhaven-mcp
+- PyPI: https://pypi.org/project/stadt-bremerhaven-mcp/
+- Install: `claude mcp add --transport stdio --scope user stadt-bremerhaven -- uvx stadt-bremerhaven-mcp`
+- Tools (6):
+
+  - `caschys_latest`: Latest Caschys Blog news, newest first
+  - `caschys_by_topic`: Latest Caschys Blog news from one topic (Android, Apple, Backup & Security, Firefox & Thunderbird, Games, Google, Hardware, Internet, iOS, Linux, Mobile, Mobility, Smart Home, Software & Co, Streaming, Windows)
+  - `caschys_search_news`: Search Caschys Blog news by keyword across the main + topic feeds
+  - `caschys_by_author`: Latest Caschys Blog news by one author across the main + topic feeds
+  - `caschys_topics`: The Caschys Blog topics with their official RSS feed URLs
+  - `caschys_get_article`: Full text of a Caschys Blog article

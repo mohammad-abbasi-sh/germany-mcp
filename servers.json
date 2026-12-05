@@ -1343,6 +1343,40 @@
      "summary": "Full text of a tz.de article (paywalled pages return teaser only)"
     }
    ]
+  },
+  {
+   "description": "stadt-bremerhaven.de — Caschys Blog, the German tech blog by Carsten Knobloch since 2005 (no key): latest news, news by topic, search, news by author, topics directory & full article text.",
+   "name": "stadt-bremerhaven-mcp",
+   "pypi": "stadt-bremerhaven-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/stadt-bremerhaven-mcp",
+   "title": "stadt-bremerhaven.de — Caschys Blog: latest tech news, topics, search, authors & article text",
+   "title_de": "stadt-bremerhaven.de — Caschys Blog: neueste Tech-Meldungen, Themen, Suche, Autoren & Artikeltexte",
+   "tools": [
+    {
+     "name": "caschys_latest",
+     "summary": "Latest Caschys Blog news, newest first"
+    },
+    {
+     "name": "caschys_by_topic",
+     "summary": "Latest Caschys Blog news from one topic (Android, Apple, Backup & Security, Firefox & Thunderbird, Games, Google, Hardware, Internet, iOS, Linux, Mobile, Mobility, Smart Home, Software & Co, Streaming, Windows)"
+    },
+    {
+     "name": "caschys_search_news",
+     "summary": "Search Caschys Blog news by keyword across the main + topic feeds"
+    },
+    {
+     "name": "caschys_by_author",
+     "summary": "Latest Caschys Blog news by one author across the main + topic feeds"
+    },
+    {
+     "name": "caschys_topics",
+     "summary": "The Caschys Blog topics with their official RSS feed URLs"
+    },
+    {
+     "name": "caschys_get_article",
+     "summary": "Full text of a Caschys Blog article"
+    }
+   ]
   }
  ]
 }

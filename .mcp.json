@@ -257,6 +257,12 @@
       "args": [
         "tz-mcp"
       ]
+    },
+    "stadt-bremerhaven": {
+      "command": "uvx",
+      "args": [
+        "stadt-bremerhaven-mcp"
+      ]
     }
   }
 }

@@ -54,8 +54,9 @@ Agents can't use what they can't reach. This catalog gives AI agents live access
 | [merkur-mcp](https://github.com/mohammad-abbasi-sh/merkur-mcp) | merkur.de — Münchner Merkur, big Bavarian regional daily: latest news, news by section, search, news by author & article text | 6 | `uvx merkur-mcp==0.1.0` |
 | [fr-mcp](https://github.com/mohammad-abbasi-sh/fr-mcp) | fr.de — Frankfurter Rundschau, Frankfurt-based national daily: latest news, news by section, search, news by author & article text | 6 | `uvx fr-mcp==0.1.0` |
 | [tz-mcp](https://github.com/mohammad-abbasi-sh/tz-mcp) | tz.de — Münchner tz, Munich tabloid: latest news, news by section, search, news by author & article text | 6 | `uvx tz-mcp==0.1.0` |
+| [stadt-bremerhaven-mcp](https://github.com/mohammad-abbasi-sh/stadt-bremerhaven-mcp) | stadt-bremerhaven.de — Caschys Blog, German tech blog since 2005: latest tech news, news by topic, search, news by author & article text | 6 | `uvx stadt-bremerhaven-mcp==0.1.0` |
 
-*One new server every day. Each server ships with tests, fixtures and trilingual docs. 43 servers live — and the queue keeps growing (see the build queue).*
+*One new server every day. Each server ships with tests, fixtures and trilingual docs. 44 servers live — and the queue keeps growing (see the build queue).*
 
 ## For AI agents
 

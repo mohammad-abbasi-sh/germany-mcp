@@ -1377,6 +1377,40 @@
      "summary": "Full text of a Caschys Blog article"
     }
    ]
+  },
+  {
+   "description": "augsburger-allgemeine.de — Augsburger Allgemeine, one of Germany's biggest regional newspapers (no key): latest news, news by topic, search, videos, topics directory & full article text.",
+   "name": "augsburger-allgemeine-mcp",
+   "pypi": "augsburger-allgemeine-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/augsburger-allgemeine-mcp",
+   "title": "augsburger-allgemeine.de — latest news, topics, search, videos & article text",
+   "title_de": "augsburger-allgemeine.de — neueste Meldungen, Themen, Suche, Videos & Artikeltexte",
+   "tools": [
+    {
+     "name": "aa_latest",
+     "summary": "Latest augsburger-allgemeine.de news, newest first"
+    },
+    {
+     "name": "aa_by_topic",
+     "summary": "Latest augsburger-allgemeine.de news from one topic (city or topic from the feed's <category>)"
+    },
+    {
+     "name": "aa_topics",
+     "summary": "The augsburger-allgemeine.de topics with live item counts"
+    },
+    {
+     "name": "aa_search_news",
+     "summary": "Search augsburger-allgemeine.de news by keyword across the official RSS feed"
+    },
+    {
+     "name": "aa_videos",
+     "summary": "Latest augsburger-allgemeine.de videos (/mediathek/.../video-<id>)"
+    },
+    {
+     "name": "aa_get_article",
+     "summary": "Full text of an augsburger-allgemeine.de article (video pages return description + duration)"
+    }
+   ]
   }
  ]
 }

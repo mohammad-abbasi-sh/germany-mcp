@@ -1,6 +1,6 @@
 # Germany MCP — full catalog
 
-Generated 2026-12-05T10:50:27Z. 44 read-only MCP servers (234 tools) for German web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-12-06T10:34:03Z. 45 read-only MCP servers (240 tools) for German web services. Every server runs locally with uvx, no API key, no account.
 
 ## bundesliga-mcp
 
@@ -719,3 +719,20 @@ stadt-bremerhaven.de — Caschys Blog, the German tech blog by Carsten Knobloch 
   - `caschys_by_author`: Latest Caschys Blog news by one author across the main + topic feeds
   - `caschys_topics`: The Caschys Blog topics with their official RSS feed URLs
   - `caschys_get_article`: Full text of a Caschys Blog article
+
+## augsburger-allgemeine-mcp
+
+augsburger-allgemeine.de — Augsburger Allgemeine, one of Germany's biggest regional newspapers (no key): latest news, news by topic, search, videos, topics directory & full article text.
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/augsburger-allgemeine-mcp
+- PyPI: https://pypi.org/project/augsburger-allgemeine-mcp/
+- Install: `claude mcp add --transport stdio --scope user augsburger-allgemeine -- uvx augsburger-allgemeine-mcp`
+- Tools (6):
+
+  - `aa_latest`: Latest augsburger-allgemeine.de news, newest first
+  - `aa_by_topic`: Latest augsburger-allgemeine.de news from one topic (city or topic from the feed's <category>)
+  - `aa_topics`: The augsburger-allgemeine.de topics with live item counts
+  - `aa_search_news`: Search augsburger-allgemeine.de news by keyword across the official RSS feed
+  - `aa_videos`: Latest augsburger-allgemeine.de videos (/mediathek/.../video-<id>)
+  - `aa_get_article`: Full text of an augsburger-allgemeine.de article (video pages return description + duration)

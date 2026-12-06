@@ -263,6 +263,12 @@
       "args": [
         "stadt-bremerhaven-mcp"
       ]
+    },
+    "augsburger-allgemeine": {
+      "command": "uvx",
+      "args": [
+        "augsburger-allgemeine-mcp"
+      ]
     }
   }
 }

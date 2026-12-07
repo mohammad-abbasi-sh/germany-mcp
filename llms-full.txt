@@ -1,6 +1,6 @@
 # Germany MCP — full catalog
 
-Generated 2026-12-06T10:34:03Z. 45 read-only MCP servers (240 tools) for German web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-12-07T10:36:47Z. 46 read-only MCP servers (247 tools) for German web services. Every server runs locally with uvx, no API key, no account.
 
 ## bundesliga-mcp
 
@@ -736,3 +736,21 @@ augsburger-allgemeine.de — Augsburger Allgemeine, one of Germany's biggest reg
   - `aa_search_news`: Search augsburger-allgemeine.de news by keyword across the official RSS feed
   - `aa_videos`: Latest augsburger-allgemeine.de videos (/mediathek/.../video-<id>)
   - `aa_get_article`: Full text of an augsburger-allgemeine.de article (video pages return description + duration)
+
+## hna-mcp
+
+hna.de — Hessische/Niedersächsische Allgemeine (HNA), the Kassel regional daily (no key): latest news, news by section, search, news by author, sections directory & full article text.
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/hna-mcp
+- PyPI: https://pypi.org/project/hna-mcp/
+- Install: `claude mcp add --transport stdio --scope user hna -- uvx hna-mcp`
+- Tools (7):
+
+  - `hna_latest`: Latest hna.de news, newest first
+  - `hna_by_section`: Latest hna.de news from one section (politik, sport, kassel, lokales, welt, wirtschaft, kultur, verbraucher, wissen)
+  - `hna_search_news`: Search hna.de news by keyword across the official main + section RSS feeds
+  - `hna_by_author`: Latest hna.de news by one author (the feeds' dc:creator field)
+  - `hna_sections`: The hna.de sections with their official RSS feed URLs
+  - `hna_get_article`: Full text of an hna.de article (server-rendered <article> paragraphs; JSON-LD headline/teaser/date/author)
+  - `hna_health`: Reachability probe of the hna.de RSS feed

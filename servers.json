@@ -1411,6 +1411,44 @@
      "summary": "Full text of an augsburger-allgemeine.de article (video pages return description + duration)"
     }
    ]
+  },
+  {
+   "description": "hna.de — Hessische/Niedersächsische Allgemeine (HNA), the Kassel regional daily (no key): latest news, news by section, search, news by author, sections directory & full article text.",
+   "name": "hna-mcp",
+   "pypi": "hna-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/hna-mcp",
+   "title": "hna.de — latest news, sections, search, authors & article text",
+   "title_de": "hna.de — neueste Meldungen, Rubriken, Suche, Autoren & Artikeltexte",
+   "tools": [
+    {
+     "name": "hna_latest",
+     "summary": "Latest hna.de news, newest first"
+    },
+    {
+     "name": "hna_by_section",
+     "summary": "Latest hna.de news from one section (politik, sport, kassel, lokales, welt, wirtschaft, kultur, verbraucher, wissen)"
+    },
+    {
+     "name": "hna_search_news",
+     "summary": "Search hna.de news by keyword across the official main + section RSS feeds"
+    },
+    {
+     "name": "hna_by_author",
+     "summary": "Latest hna.de news by one author (the feeds' dc:creator field)"
+    },
+    {
+     "name": "hna_sections",
+     "summary": "The hna.de sections with their official RSS feed URLs"
+    },
+    {
+     "name": "hna_get_article",
+     "summary": "Full text of an hna.de article (server-rendered <article> paragraphs; JSON-LD headline/teaser/date/author)"
+    },
+    {
+     "name": "hna_health",
+     "summary": "Reachability probe of the hna.de RSS feed"
+    }
+   ]
   }
  ]
 }

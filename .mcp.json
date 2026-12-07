@@ -269,6 +269,12 @@
       "args": [
         "augsburger-allgemeine-mcp"
       ]
+    },
+    "hna": {
+      "command": "uvx",
+      "args": [
+        "hna-mcp"
+      ]
     }
   }
 }

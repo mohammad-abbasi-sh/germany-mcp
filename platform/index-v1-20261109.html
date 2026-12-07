@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101A36">
 <title>Germany MCP — Connect AI to the World</title>
-<meta name="description" content="Germany MCP: the complete reference for unofficial read-only MCP servers for German web services — 36 servers, 183 tools, in English, Deutsch and فارسی.">
+<meta name="description" content="Germany MCP: the complete reference for unofficial read-only MCP servers for German web services — 46 servers, 247 tools, in English, Deutsch and فارسی.">
 <link rel="canonical" href="https://mohammad-abbasi-sh.github.io/germany-mcp/">
 <link rel="icon" href="favicon.ico">
 <link rel="alternate" hreflang="fa" href="#/fa/">
@@ -13,7 +13,7 @@
 <link rel="alternate" hreflang="x-default" href="#/en/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Germany MCP — Connect AI to the World">
-<meta property="og:description" content="Unofficial read-only MCP servers for German web services: football, news, media, weather, transport and open data. 36 servers, 183 tools. English, Deutsch, فارسی.">
+<meta property="og:description" content="Unofficial read-only MCP servers for German web services: football, news, media, weather, transport and open data. 46 servers, 247 tools. English, Deutsch, فارسی.">
 <meta property="og:image" content="https://mohammad-abbasi-sh.github.io/germany-mcp/og-image.png">
 <meta name="twitter:image" content="https://mohammad-abbasi-sh.github.io/germany-mcp/og-image.png">
 <meta property="og:locale" content="fa_IR">
@@ -21,12 +21,12 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Germany MCP — Connect AI to the World">
-<meta name="twitter:description" content="Unofficial read-only MCP servers for German web services. 36 servers, 183 tools. EN / DE / FA.">
+<meta name="twitter:description" content="Unofficial read-only MCP servers for German web services. 46 servers, 247 tools. EN / DE / FA.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Germany MCP","alternateName":"Germany MCP Catalog","url":"https://mohammad-abbasi-sh.github.io/germany-mcp/","inLanguage":["fa","de","en"],"description":"Unofficial read-only MCP servers for German web services: 36 servers, 183 tools.","creator":{"@type":"Person","name":"Mohammad Abbasi","url":"https://github.com/mohammad-abbasi-sh"},"potentialAction":{"@type":"SearchAction","target":"https://mohammad-abbasi-sh.github.io/germany-mcp/#/en/ask/{search_term_string}","query-input":"required name=search_term_string"}}
+{"@context":"https://schema.org","@type":"WebSite","name":"Germany MCP","alternateName":"Germany MCP Catalog","url":"https://mohammad-abbasi-sh.github.io/germany-mcp/","inLanguage":["fa","de","en"],"description":"Unofficial read-only MCP servers for German web services: 46 servers, 247 tools.","creator":{"@type":"Person","name":"Mohammad Abbasi","url":"https://github.com/mohammad-abbasi-sh"},"potentialAction":{"@type":"SearchAction","target":"https://mohammad-abbasi-sh.github.io/germany-mcp/#/en/ask/{search_term_string}","query-input":"required name=search_term_string"}}
 </script>
 <script id="ld-dynamic" type="application/ld+json">{}</script>
 <style>
@@ -1161,6 +1161,160 @@ const SERVERS = [
    {n:"faz_sections",s:"Sections in today's FAZ main feed, with story counts",sf:"بخش‌های فید اصلی امروز FAZ با تعداد مقاله‌ها",st:"Ressorts des heutigen FAZ-Hauptfeeds mit Artikelzahlen"},
    {n:"faz_by_author",s:"Newest FAZ stories by one author",sf:"تازه‌ترین مقاله‌های FAZ از یک نویسنده",st:"Neueste FAZ-Artikel einer Autorin / eines Autors"},
    {n:"faz_get_article",s:"Full text of a FAZ article (FAZ+ flagged paywalled)",sf:"متن کامل یک مقالهٔ FAZ (FAZ+ با پرچم پولی مشخص می‌شود)",st:"Volltext eines FAZ-Artikels (FAZ+ wird als Paywall gekennzeichnet)"}
+  ]},
+{ id:"computerbase-mcp", cat:"news", color:"#1B3A5C", letter:"🖥️", featured:false, added:37,
+  title:"ComputerBase — latest tech news, search, topics, downloads & article text",
+  title_de:"ComputerBase — neueste Tech-Meldungen, Suche, Themen, Downloads & Artikeltexte",
+  desc:"ComputerBase — one of Germany's biggest tech sites (no key): latest tech news, search, stories by topic and author, topics & authors, software downloads & full article text (Plus flagged paywalled).",
+  desc_fa:"ComputerBase — یکی از بزرگ‌ترین سایت‌های فناوری آلمان (بدون کلید): تازه‌ترین اخبار فناوری، جست‌وجوی کلیدواژه، مقاله‌ها بر اساس موضوع و نویسنده، موضوع‌ها و نویسنده‌های فید امروز، تازه‌ترین دانلودهای نرم‌افزار و متن کامل مقالات (Plus با پرچم پولی مشخص می‌شود).",
+  desc_de:"ComputerBase — eine der größten deutschen Tech-Seiten (kein Schlüssel): neueste Tech-Meldungen, Stichwortsuche, Artikel nach Thema und Autor:in, Themen und Autor:innen des heutigen Feeds, neueste Software-Downloads und Artikeltexte (Plus wird als Paywall gekennzeichnet).",
+  repo:"https://github.com/mohammad-abbasi-sh/computerbase-mcp", pypi:"computerbase-mcp",
+  tools:[
+   {n:"computerbase_latest",s:"Latest ComputerBase tech news, newest first",sf:"تازه‌ترین اخبار فناوری ComputerBase، جدیدترین اول",st:"Neueste ComputerBase-Tech-Meldungen, neueste zuerst"},
+   {n:"computerbase_search_news",s:"Search ComputerBase news by keyword across the main feed",sf:"جست‌وجوی اخبار ComputerBase با کلیدواژه در فید اصلی",st:"Nachrichtensuche nach Stichwort im ComputerBase-Hauptfeed"},
+   {n:"computerbase_by_topic",s:"Newest ComputerBase stories on one topic",sf:"تازه‌ترین مقاله‌های ComputerBase در یک موضوع",st:"Neueste ComputerBase-Artikel zu einem Thema"},
+   {n:"computerbase_topics",s:"Topics in today's ComputerBase main feed, with story counts",sf:"موضوع‌های فید اصلی امروز ComputerBase با تعداد مقاله‌ها",st:"Themen des heutigen ComputerBase-Hauptfeeds mit Artikelzahlen"},
+   {n:"computerbase_by_author",s:"Newest ComputerBase stories by one author",sf:"تازه‌ترین مقاله‌های ComputerBase از یک نویسنده",st:"Neueste ComputerBase-Artikel einer Autorin / eines Autors"},
+   {n:"computerbase_authors",s:"Authors in today's ComputerBase main feed, with story counts",sf:"نویسنده‌های فید اصلی امروز ComputerBase با تعداد مقاله‌ها",st:"Autor:innen des heutigen ComputerBase-Hauptfeeds mit Artikelzahlen"},
+   {n:"computerbase_downloads",s:"Latest software downloads from ComputerBase",sf:"تازه‌ترین دانلودهای نرم‌افزار ComputerBase",st:"Neueste Software-Downloads von ComputerBase"},
+   {n:"computerbase_get_article",s:"Full text of a ComputerBase article (Plus flagged paywalled)",sf:"متن کامل یک مقالهٔ ComputerBase (Plus با پرچم پولی مشخص می‌شود)",st:"Volltext eines ComputerBase-Artikels (Plus wird als Paywall gekennzeichnet)"}
+  ]},
+{ id:"pcwelt-mcp", cat:"news", color:"#C8102E", letter:"💾", featured:false, added:38,
+  title:"PC-WELT — latest tech news, search, topics, downloads & article text",
+  title_de:"PC-WELT — neueste Tech-Meldungen, Suche, Themen, Downloads & Artikeltexte",
+  desc:"PC-WELT — one of Germany's biggest tech magazines (no key): latest tech news, search, stories by topic, topics, software downloads with version metadata & full article text (Plus flagged paywalled).",
+  desc_fa:"PC-WELT — یکی از بزرگ‌ترین مجله‌های فناوری آلمان (بدون کلید): تازه‌ترین اخبار فناوری، جست‌وجوی کلیدواژه، مقاله‌ها بر اساس موضوع، موضوع‌های فید امروز، تازه‌ترین دانلودهای نرم‌افزار با اطلاعات نسخه و متن کامل مقالات (Plus با پرچم پولی مشخص می‌شود).",
+  desc_de:"PC-WELT — eines der größten deutschen Tech-Magazine (kein Schlüssel): neueste Tech-Meldungen, Stichwortsuche, Artikel nach Thema, Themen des heutigen Feeds, neueste Software-Downloads mit Versionsangaben und Artikeltexte (Plus wird als Paywall gekennzeichnet).",
+  repo:"https://github.com/mohammad-abbasi-sh/pcwelt-mcp", pypi:"pcwelt-mcp",
+  tools:[
+   {n:"pcwelt_latest",s:"Latest PC-WELT tech news, newest first",sf:"تازه‌ترین اخبار فناوری PC-WELT، جدیدترین اول",st:"Neueste PC-WELT-Tech-Meldungen, neueste zuerst"},
+   {n:"pcwelt_search_news",s:"Search PC-WELT news by keyword across the main feed",sf:"جست‌وجوی اخبار PC-WELT با کلیدواژه در فید اصلی",st:"Nachrichtensuche nach Stichwort im PC-WELT-Hauptfeed"},
+   {n:"pcwelt_by_topic",s:"Newest PC-WELT stories on one topic",sf:"تازه‌ترین مقاله‌های PC-WELT در یک موضوع",st:"Neueste PC-WELT-Artikel zu einem Thema"},
+   {n:"pcwelt_topics",s:"Topics in today's PC-WELT main feed, with story counts",sf:"موضوع‌های فید اصلی امروز PC-WELT با تعداد مقاله‌ها",st:"Themen des heutigen PC-WELT-Hauptfeeds mit Artikelzahlen"},
+   {n:"pcwelt_downloads",s:"Latest software downloads from PC-WELT, with version metadata",sf:"تازه‌ترین دانلودهای نرم‌افزار PC-WELT با اطلاعات نسخه",st:"Neueste Software-Downloads von PC-WELT mit Versionsangaben"},
+   {n:"pcwelt_get_article",s:"Full text of a PC-WELT article (Plus flagged paywalled)",sf:"متن کامل یک مقالهٔ PC-WELT (Plus با پرچم پولی مشخص می‌شود)",st:"Volltext eines PC-WELT-Artikels (Plus wird als Paywall gekennzeichnet)"}
+  ]},
+{ id:"swr-mcp", cat:"news", color:"#004B8D", letter:"📡", featured:false, added:39,
+  title:"SWR — latest news, regions, topics & article text",
+  title_de:"SWR — neueste Meldungen, Regionen, Themen & Artikeltexte",
+  desc:"SWR — the Südwestrundfunk, ARD public broadcaster for Baden-Württemberg and Rheinland-Pfalz (no key): latest news, SWR Aktuell, news by region, search, stories by topic, topics & full article text (no paywall).",
+  desc_fa:"SWR — زودوستروندفونک، رسانهٔ عمومی ARD برای بادن-وورتمبرگ و راینلاند-فالتس (بدون کلید): تازه‌ترین خبرها، فید SWR Aktuell، خبرها بر اساس منطقه، جست‌وجوی کلیدواژه، مقاله‌ها بر اساس موضوع، موضوع‌های فید امروز و متن کامل مقالات (بدون دیوار پرداخت).",
+  desc_de:"SWR — der Südwestrundfunk, ARD-Sender für Baden-Württemberg und Rheinland-Pfalz (kein Schlüssel): neueste Meldungen, SWR-Aktuell-Feed, Nachrichten nach Region, Stichwortsuche, Artikel nach Thema, Themen des heutigen Feeds und Artikeltexte (keine Paywall).",
+  repo:"https://github.com/mohammad-abbasi-sh/swr-mcp", pypi:"swr-mcp",
+  tools:[
+   {n:"swr_latest",s:"Latest SWR news, newest first",sf:"تازه‌ترین خبرهای SWR، جدیدترین اول",st:"Neueste SWR-Meldungen, neueste zuerst"},
+   {n:"swr_aktuell",s:"Latest SWR Aktuell news, newest first",sf:"تازه‌ترین خبرهای SWR Aktuell، جدیدترین اول",st:"Neueste SWR-Aktuell-Meldungen, neueste zuerst"},
+   {n:"swr_region",s:"Latest SWR Aktuell news from one region (Baden-Württemberg or Rheinland-Pfalz)",sf:"تازه‌ترین خبرهای SWR Aktuell از یک منطقه (بادن-وورتمبرگ یا راینلاند-فالتس)",st:"Neueste SWR-Aktuell-Meldungen aus einer Region (Baden-Württemberg oder Rheinland-Pfalz)"},
+   {n:"swr_search_news",s:"Search SWR news by keyword across the main feed",sf:"جست‌وجوی خبرهای SWR با کلیدواژه در فید اصلی",st:"Nachrichtensuche nach Stichwort im SWR-Hauptfeed"},
+   {n:"swr_by_topic",s:"Newest SWR stories on one topic",sf:"تازه‌ترین مقاله‌های SWR در یک موضوع",st:"Neueste SWR-Artikel zu einem Thema"},
+   {n:"swr_topics",s:"Topics in today's SWR main feed, with story counts",sf:"موضوع‌های فید اصلی امروز SWR با تعداد مقاله‌ها",st:"Themen des heutigen SWR-Hauptfeeds mit Artikelzahlen"},
+   {n:"swr_get_article",s:"Full text of an SWR article (video pages return a short description)",sf:"متن کامل یک مقالهٔ SWR (صفحات ویدیو توضیح کوتاه دارند)",st:"Volltext eines SWR-Artikels (Videoseiten haben eine kurze Beschreibung)"}
+  ]},
+{ id:"rbb-mcp", cat:"news", color:"#E2001A", letter:"📻", featured:false, added:40,
+  title:"rbb24 — latest news, regions, sections & article text",
+  title_de:"rbb24 — neueste Meldungen, Regionen, Rubriken & Artikeltexte",
+  desc:"rbb24 — the Rundfunk Berlin-Brandenburg, ARD public broadcaster for Berlin and Brandenburg (no key): latest news, news by region, news by section, search, sections directory & full article text (no paywall).",
+  desc_fa:"rbb24 — روندفونک برلین-براندنبورگ، رسانهٔ عمومی ARD برای برلین و براندنبورگ (بدون کلید): تازه‌ترین خبرها، خبرها بر اساس منطقه، خبرها بر اساس بخش، جست‌وجوی کلیدواژه، فهرست بخش‌ها و منطقه‌ها و متن کامل مقالات (بدون دیوار پرداخت).",
+  desc_de:"rbb24 — der Rundfunk Berlin-Brandenburg, ARD-Sender für Berlin und Brandenburg (kein Schlüssel): neueste Meldungen, Nachrichten nach Region, Nachrichten nach Rubrik, Stichwortsuche, Rubriken- und Regionenverzeichnis und Artikeltexte (keine Paywall).",
+  repo:"https://github.com/mohammad-abbasi-sh/rbb-mcp", pypi:"rbb-mcp",
+  tools:[
+   {n:"rbb_latest",s:"Latest rbb24 news, newest first",sf:"تازه‌ترین خبرهای rbb24، جدیدترین اول",st:"Neueste rbb24-Meldungen, neueste zuerst"},
+   {n:"rbb_region",s:"Latest rbb24 news from one region (Berlin or Brandenburg)",sf:"تازه‌ترین خبرهای rbb24 از یک منطقه (برلین یا براندنبورگ)",st:"Neueste rbb24-Meldungen aus einer Region (Berlin oder Brandenburg)"},
+   {n:"rbb_section",s:"Latest rbb24 news from one section (politik, sport, kultur, wirtschaft, panorama)",sf:"تازه‌ترین خبرهای rbb24 از یک بخش (سیاست، ورزش، فرهنگ، اقتصاد، پانوراما)",st:"Neueste rbb24-Meldungen aus einer Rubrik (Politik, Sport, Kultur, Wirtschaft, Panorama)"},
+   {n:"rbb_search_news",s:"Search rbb24 news by keyword across the main + section feeds",sf:"جست‌وجوی خبرهای rbb24 با کلیدواژه در فید اصلی و فیدهای بخشی",st:"Nachrichtensuche nach Stichwort im rbb24-Hauptfeed und den Rubriken-Feeds"},
+   {n:"rbb_sections",s:"The rbb24 sections and regions with their official RSS feed URLs",sf:"بخش‌ها و منطقه‌های rbb24 با آدرس فیدهای رسمی RSS آن‌ها",st:"Die rbb24-Rubriken und Regionen mit ihren offiziellen RSS-Feed-URLs"},
+   {n:"rbb_get_article",s:"Full text of an rbb24 article (video pages return a short description)",sf:"متن کامل یک مقالهٔ rbb24 (صفحات ویدیو توضیح کوتاه دارند)",st:"Volltext eines rbb24-Artikels (Videoseiten haben eine kurze Beschreibung)"}
+  ]},
+{ id:"merkur-mcp", cat:"news", color:"#00559F", letter:"📰", featured:false, added:41,
+  title:"merkur.de — latest news, sections, search, authors & article text",
+  title_de:"merkur.de — neueste Meldungen, Rubriken, Suche, Autoren & Artikeltexte",
+  desc:"merkur.de — the Münchner Merkur, big Bavarian regional daily (Ippen group) (no key): latest news, news by section, search, news by author, sections directory & full article text.",
+  desc_fa:"merkur.de — مونشنر مرکور، روزنامهٔ بزرگ منطقه‌ای بایرن (گروه ایپن، بدون کلید): تازه‌ترین خبرها، خبرها بر اساس بخش، جست‌وجوی کلیدواژه، خبرها بر اساس نویسنده، فهرست بخش‌ها و متن کامل مقالات (صفحهٔ پولی فقط تیزر دارد).",
+  desc_de:"merkur.de — der Münchner Merkur, große bayerische Regionalzeitung der Ippen-Gruppe (kein Schlüssel): neueste Meldungen, Nachrichten nach Rubrik, Stichwortsuche, Meldungen nach Autor, Rubrikenverzeichnis und Artikeltexte (Bezahlseiten nur mit Teaser).",
+  repo:"https://github.com/mohammad-abbasi-sh/merkur-mcp", pypi:"merkur-mcp",
+  tools:[
+   {n:"merkur_latest",s:"Latest merkur.de news, newest first",sf:"تازه‌ترین خبرهای merkur.de، جدیدترین اول",st:"Neueste merkur.de-Meldungen, neueste zuerst"},
+   {n:"merkur_section",s:"Latest merkur.de news from one section (politik, lokales, sport, bayern, deutschland, welt, wirtschaft, boulevard, verbraucher, leben, wissen)",sf:"تازه‌ترین خبرهای merkur.de از یک بخش (سیاست، محلی، ورزش، بایرن، آلمان، جهان، اقتصاد، سرگرمی، مصرف‌کننده، زندگی، دانش)",st:"Neueste merkur.de-Meldungen aus einer Rubrik (Politik, Lokales, Sport, Bayern, Deutschland, Welt, Wirtschaft, Boulevard, Verbraucher, Leben, Wissen)"},
+   {n:"merkur_search_news",s:"Search merkur.de news by keyword across the main + section feeds",sf:"جست‌وجوی خبرهای merkur.de با کلیدواژه در فید اصلی و فیدهای بخشی",st:"Nachrichtensuche nach Stichwort im merkur.de-Hauptfeed und den Rubriken-Feeds"},
+   {n:"merkur_by_author",s:"Latest merkur.de news by one author across the main + section feeds",sf:"تازه‌ترین خبرهای merkur.de از یک نویسنده",st:"Neueste merkur.de-Meldungen eines Autors"},
+   {n:"merkur_sections",s:"The merkur.de sections with their official RSS feed URLs",sf:"بخش‌های merkur.de با آدرس فیدهای رسمی RSS آن‌ها",st:"Die merkur.de-Rubriken mit ihren offiziellen RSS-Feed-URLs"},
+   {n:"merkur_get_article",s:"Full text of a merkur.de article (paywalled pages return teaser only)",sf:"متن کامل یک مقالهٔ merkur.de (صفحهٔ پولی فقط تیزر دارد)",st:"Volltext eines merkur.de-Artikels (Bezahlseiten nur mit Teaser)"}
+  ]},
+{ id:"fr-mcp", cat:"news", color:"#A6192E", letter:"🏙️", featured:false, added:42,
+  title:"fr.de — latest news, sections, search, authors & article text",
+  title_de:"fr.de — neueste Meldungen, Rubriken, Suche, Autoren & Artikeltexte",
+  desc:"fr.de — Frankfurter Rundschau, Frankfurt-based national daily (Ippen group) (no key): latest news, news by section, search, news by author, sections directory & full article text.",
+  desc_fa:"fr.de — فرانکفورتر روندشاو، روزنامهٔ سراسری فرانکفورت (گروه ایپن، بدون کلید): تازه‌ترین خبرها، خبرها بر اساس بخش، جست‌وجوی کلیدواژه، خبرها بر اساس نویسنده، فهرست بخش‌ها و متن کامل مقالات (صفحهٔ پولی فقط تیزر دارد).",
+  desc_de:"fr.de — die Frankfurter Rundschau, überregionale Tageszeitung aus Frankfurt (Ippen-Gruppe, kein Schlüssel): neueste Meldungen, Nachrichten nach Rubrik, Stichwortsuche, Meldungen nach Autor, Rubrikenverzeichnis und Artikeltexte (Bezahlseiten nur mit Teaser).",
+  repo:"https://github.com/mohammad-abbasi-sh/fr-mcp", pypi:"fr-mcp",
+  tools:[
+   {n:"fr_latest",s:"Latest fr.de news, newest first",sf:"تازه‌ترین خبرهای fr.de، جدیدترین اول",st:"Neueste fr.de-Meldungen, neueste zuerst"},
+   {n:"fr_section",s:"Latest fr.de news from one section (politik, wirtschaft, sport, kultur, hessen, frankfurt, verbraucher, wissen, panorama, ratgeber, meinung, eintracht-frankfurt)",sf:"تازه‌ترین خبرهای fr.de از یک بخش (سیاست، اقتصاد، ورزش، فرهنگ، هسن، فرانکفورت، مصرف‌کننده، دانش، پانوراما، راهنما، نظر، آینتراخت فرانکفورت)",st:"Neueste fr.de-Meldungen aus einer Rubrik (Politik, Wirtschaft, Sport, Kultur, Hessen, Frankfurt, Verbraucher, Wissen, Panorama, Ratgeber, Meinung, Eintracht Frankfurt)"},
+   {n:"fr_search_news",s:"Search fr.de news by keyword across the main + section feeds",sf:"جست‌وجوی خبرهای fr.de با کلیدواژه در فید اصلی و فیدهای بخشی",st:"Nachrichtensuche nach Stichwort im fr.de-Hauptfeed und den Rubriken-Feeds"},
+   {n:"fr_by_author",s:"Latest fr.de news by one author across the main + section feeds",sf:"تازه‌ترین خبرهای fr.de از یک نویسنده",st:"Neueste fr.de-Meldungen eines Autors"},
+   {n:"fr_sections",s:"The fr.de sections with their official RSS feed URLs",sf:"بخش‌های fr.de با آدرس فیدهای رسمی RSS آن‌ها",st:"Die fr.de-Rubriken mit ihren offiziellen RSS-Feed-URLs"},
+   {n:"fr_get_article",s:"Full text of a fr.de article (paywalled pages return teaser only)",sf:"متن کامل یک مقالهٔ fr.de (صفحهٔ پولی فقط تیزر دارد)",st:"Volltext eines fr.de-Artikels (Bezahlseiten nur mit Teaser)"}
+  ]},
+{ id:"tz-mcp", cat:"news", color:"#0F4C81", letter:"🌆", featured:false, added:43,
+  title:"tz.de — latest news, sections, search, authors & article text",
+  title_de:"tz.de — neueste Meldungen, Rubriken, Suche, Autoren & Artikeltexte",
+  desc:"tz.de — Münchner tz, Munich tabloid (Ippen group) (no key): latest news, news by section, search, news by author, sections directory & full article text.",
+  desc_fa:"tz.de — روزنامهٔ tz مونیخ، روزنامهٔ عامه‌پسند مونیخ (گروه ایپن، بدون کلید): تازه‌ترین خبرها، خبرها بر اساس بخش، جست‌وجوی کلیدواژه، خبرها بر اساس نویسنده، فهرست بخش‌ها و متن کامل مقالات (صفحهٔ پولی فقط تیزر دارد).",
+  desc_de:"tz.de — die Münchner tz, Münchner Boulevardzeitung (Ippen-Gruppe, kein Schlüssel): neueste Meldungen, Nachrichten nach Rubrik, Stichwortsuche, Meldungen nach Autor, Rubrikenverzeichnis und Artikeltexte (Bezahlseiten nur mit Teaser).",
+  repo:"https://github.com/mohammad-abbasi-sh/tz-mcp", pypi:"tz-mcp",
+  tools:[
+   {n:"tz_latest",s:"Latest tz.de news, newest first",sf:"تازه‌ترین خبرهای tz.de، جدیدترین اول",st:"Neueste tz.de-Meldungen, neueste zuerst"},
+   {n:"tz_section",s:"Latest tz.de news from one section (politik, sport, muenchen, bayern, deutschland, welt, wirtschaft, stars, tv, digital, gesundheit, reise, geld, meinung, verbraucher, auto)",sf:"تازه‌ترین خبرهای tz.de از یک بخش (سیاست، ورزش، مونیخ، بایرن، آلمان، جهان، اقتصاد، ستاره‌ها، تلویزیون، دیجیتال، سلامت، سفر، پول، نظر، مصرف‌کننده، خودرو)",st:"Neueste tz.de-Meldungen aus einer Rubrik (Politik, Sport, München, Bayern, Deutschland, Welt, Wirtschaft, Stars, TV, Digital, Gesundheit, Reise, Geld, Meinung, Verbraucher, Auto)"},
+   {n:"tz_search_news",s:"Search tz.de news by keyword across the main + section feeds",sf:"جست‌وجوی خبرهای tz.de با کلیدواژه در فید اصلی و فیدهای بخشی",st:"Nachrichtensuche nach Stichwort im tz.de-Hauptfeed und den Rubriken-Feeds"},
+   {n:"tz_by_author",s:"Latest tz.de news by one author across the main + section feeds",sf:"تازه‌ترین خبرهای tz.de از یک نویسنده",st:"Neueste tz.de-Meldungen eines Autors"},
+   {n:"tz_sections",s:"The tz.de sections with their official RSS feed URLs",sf:"بخش‌های tz.de با آدرس فیدهای رسمی RSS آن‌ها",st:"Die tz.de-Rubriken mit ihren offiziellen RSS-Feed-URLs"},
+   {n:"tz_get_article",s:"Full text of a tz.de article (paywalled pages return teaser only)",sf:"متن کامل یک مقالهٔ tz.de (صفحهٔ پولی فقط تیزر دارد)",st:"Volltext eines tz.de-Artikels (Bezahlseiten nur mit Teaser)"}
+  ]},
+{ id:"stadt-bremerhaven-mcp", cat:"news", color:"#3A8EC2", letter:"💻", featured:false, added:44,
+  title:"stadt-bremerhaven.de — Caschys Blog: latest tech news, topics, search, authors & article text",
+  title_de:"stadt-bremerhaven.de — Caschys Blog: neueste Tech-Meldungen, Themen, Suche, Autoren & Artikeltexte",
+  desc:"stadt-bremerhaven.de — Caschys Blog, the German tech blog by Carsten Knobloch since 2005 (no key): latest news, news by topic, search, news by author, topics directory & full article text.",
+  desc_fa:"stadt-bremerhaven.de — وبلاگ فناوری کاشی (Caschys Blog) کارستن کنوبلوش، از سال ۲۰۰۵ (بدون کلید): تازه‌ترین خبرها، خبرها بر اساس موضوع، جست‌وجوی کلیدواژه، خبرها بر اساس نویسنده، فهرست موضوع‌ها و متن کامل مقالات.",
+  desc_de:"stadt-bremerhaven.de — Caschys Blog, der deutsche Tech-Blog von Carsten Knobloch seit 2005 (kein Schlüssel): neueste Meldungen, Nachrichten nach Thema, Stichwortsuche, Meldungen nach Autor, Themenverzeichnis und Artikeltexte.",
+  repo:"https://github.com/mohammad-abbasi-sh/stadt-bremerhaven-mcp", pypi:"stadt-bremerhaven-mcp",
+  tools:[
+   {n:"caschys_latest",s:"Latest Caschys Blog news, newest first",sf:"تازه‌ترین خبرهای Caschys Blog، جدیدترین اول",st:"Neueste Caschys-Blog-Meldungen, neueste zuerst"},
+   {n:"caschys_by_topic",s:"Latest Caschys Blog news from one topic (Android, Apple, Backup & Security, Firefox & Thunderbird, Games, Google, Hardware, Internet, iOS, Linux, Mobile, Mobility, Smart Home, Software & Co, Streaming, Windows)",sf:"تازه‌ترین خبرهای Caschys Blog از یک موضوع (اندروید، اپل، پشتیبان‌گیری و امنیت، فایرفاکس و تاندربرد، بازی‌ها، گوگل، سخت‌افزار، اینترنت، iOS، لینوکس، موبایل، موبیلیتی، خانهٔ هوشمند، نرم‌افزار و غیره، استریمینگ، ویندوز)",st:"Neueste Caschys-Blog-Meldungen aus einem Thema (Android, Apple, Backup & Security, Firefox & Thunderbird, Games, Google, Hardware, Internet, iOS, Linux, Mobile, Mobility, Smart Home, Software & Co, Streaming, Windows)"},
+   {n:"caschys_search_news",s:"Search Caschys Blog news by keyword across the main + topic feeds",sf:"جست‌وجوی خبرهای Caschys Blog با کلیدواژه در فید اصلی و فیدهای موضوعی",st:"Nachrichtensuche nach Stichwort im Caschys-Blog-Hauptfeed und den Themen-Feeds"},
+   {n:"caschys_by_author",s:"Latest Caschys Blog news by one author across the main + topic feeds",sf:"تازه‌ترین خبرهای Caschys Blog از یک نویسنده",st:"Neueste Caschys-Blog-Meldungen eines Autors"},
+   {n:"caschys_topics",s:"The Caschys Blog topics with their official RSS feed URLs",sf:"موضوع‌های Caschys Blog با آدرس فیدهای رسمی RSS آن‌ها",st:"Die Caschys-Blog-Themen mit ihren offiziellen RSS-Feed-URLs"},
+   {n:"caschys_get_article",s:"Full text of a Caschys Blog article",sf:"متن کامل یک مقالهٔ Caschys Blog",st:"Volltext eines Caschys-Blog-Artikels"}
+  ]},
+{ id:"augsburger-allgemeine-mcp", cat:"news", color:"#1B3A6B", letter:"🗞️", featured:false, added:45,
+  title:"augsburger-allgemeine.de — latest news, topics, search, videos & article text",
+  title_de:"augsburger-allgemeine.de — neueste Meldungen, Themen, Suche, Videos & Artikeltexte",
+  desc:"augsburger-allgemeine.de — Augsburger Allgemeine, one of Germany's biggest regional newspapers (no key): latest news, news by topic, search, videos, topics directory & full article text.",
+  desc_fa:"augsburger-allgemeine.de — روزنامهٔ آگزبورگر آلگماینه، یکی از بزرگ‌ترین روزنامه‌های منطقه‌ای آلمان (بدون کلید): تازه‌ترین خبرها، خبرها بر اساس موضوع، جست‌وجوی کلیدواژه، ویدیوها، فهرست موضوع‌ها و متن کامل مقالات.",
+  desc_de:"augsburger-allgemeine.de — die Augsburger Allgemeine, eine der größten deutschen Regionalzeitungen (kein Schlüssel): neueste Meldungen, Nachrichten nach Thema, Stichwortsuche, Videos, Themenverzeichnis und Artikeltexte.",
+  repo:"https://github.com/mohammad-abbasi-sh/augsburger-allgemeine-mcp", pypi:"augsburger-allgemeine-mcp",
+  tools:[
+   {n:"aa_latest",s:"Latest augsburger-allgemeine.de news, newest first",sf:"تازه‌ترین خبرهای augsburger-allgemeine.de، جدیدترین اول",st:"Neueste Meldungen von augsburger-allgemeine.de, neueste zuerst"},
+   {n:"aa_by_topic",s:"Latest augsburger-allgemeine.de news from one topic (city or topic from the feed's <category>)",sf:"تازه‌ترین خبرهای augsburger-allgemeine.de از یک موضوع (شهر یا موضوع از دسته‌بندی فید)",st:"Neueste Meldungen von augsburger-allgemeine.de aus einem Thema (Stadt oder Thema aus der Feed-Kategorie)"},
+   {n:"aa_topics",s:"The augsburger-allgemeine.de topics with live item counts",sf:"موضوع‌های augsburger-allgemeine.de با شمار زندهٔ موارد",st:"Die Themen von augsburger-allgemeine.de mit Live-Eintragszahlen"},
+   {n:"aa_search_news",s:"Search augsburger-allgemeine.de news by keyword across the official RSS feed",sf:"جست‌وجوی خبرهای augsburger-allgemeine.de با کلیدواژه در فید رسمی RSS",st:"Nachrichtensuche nach Stichwort im offiziellen RSS-Feed von augsburger-allgemeine.de"},
+   {n:"aa_videos",s:"Latest augsburger-allgemeine.de videos (/mediathek/.../video-<id>)",sf:"تازه‌ترین ویدیوهای augsburger-allgemeine.de (‎/mediathek/.../video-<id>‎)",st:"Neueste Videos von augsburger-allgemeine.de (/mediathek/.../video-<id>)"},
+   {n:"aa_get_article",s:"Full text of an augsburger-allgemeine.de article (video pages return description + duration)",sf:"متن کامل یک مقالهٔ augsburger-allgemeine.de (صفحهٔ ویدیو فقط توضیح + مدت دارد)",st:"Volltext eines Artikels von augsburger-allgemeine.de (Videoseiten nur mit Beschreibung + Dauer)"}
+  ]},
+{ id:"hna-mcp", cat:"news", color:"#8C1D2F", letter:"📰", featured:false, added:46,
+  title:"hna.de — latest news, sections, search, authors & article text",
+  title_de:"hna.de — neueste Meldungen, Rubriken, Suche, Autoren & Artikeltexte",
+  desc:"hna.de — Hessische/Niedersächsische Allgemeine (HNA), the Kassel regional daily (no key): latest news, news by section, search, news by author, sections directory & full article text.",
+  desc_fa:"hna.de — روزنامهٔ «هسیشه/نیدرزکزیشه آلگماینه» (HNA)، روزنامهٔ منطقه‌ای کاسل (بدون کلید): تازه‌ترین خبرها، خبرها بر اساس بخش، جست‌وجوی کلیدواژه، خبرها بر اساس نویسنده، فهرست بخش‌ها و متن کامل مقالات.",
+  desc_de:"hna.de — die Hessische/Niedersächsische Allgemeine (HNA), die Kasseler Regionalzeitung (kein Schlüssel): neueste Meldungen, Nachrichten nach Rubrik, Stichwortsuche, Nachrichten nach Autor, Rubrikenverzeichnis und Artikeltexte.",
+  repo:"https://github.com/mohammad-abbasi-sh/hna-mcp", pypi:"hna-mcp",
+  tools:[
+   {n:"hna_latest",s:"Latest hna.de news, newest first",sf:"تازه‌ترین خبرهای hna.de، جدیدترین اول",st:"Neueste Meldungen von hna.de, neueste zuerst"},
+   {n:"hna_by_section",s:"Latest hna.de news from one section (politik, sport, kassel, lokales, welt, wirtschaft, kultur, verbraucher, wissen)",sf:"تازه‌ترین خبرهای hna.de از یک بخش (سیاست، ورزش، کاسل، محلی، جهان، اقتصاد، فرهنگ، مصرف‌کننده، دانش)",st:"Neueste Meldungen von hna.de aus einer Rubrik (Politik, Sport, Kassel, Lokales, Welt, Wirtschaft, Kultur, Verbraucher, Wissen)"},
+   {n:"hna_search_news",s:"Search hna.de news by keyword across the official main + section RSS feeds",sf:"جست‌وجوی خبرهای hna.de با کلیدواژه در فیدهای رسمی RSS",st:"Nachrichtensuche nach Stichwort in den offiziellen RSS-Feeds von hna.de"},
+   {n:"hna_by_author",s:"Latest hna.de news by one author (the feeds' dc:creator field)",sf:"تازه‌ترین خبرهای hna.de از یک نویسنده (فیلد dc:creator فیدها)",st:"Neueste Meldungen von hna.de von einem Autor (das dc:creator-Feld der Feeds)"},
+   {n:"hna_sections",s:"The hna.de sections with their official RSS feed URLs",sf:"بخش‌های hna.de با آدرس فیدهای رسمی RSS آن‌ها",st:"Die Rubriken von hna.de mit ihren offiziellen RSS-Feed-URLs"},
+   {n:"hna_get_article",s:"Full text of an hna.de article (server-rendered <article> paragraphs; JSON-LD headline/teaser/date/author)",sf:"متن کامل یک مقالهٔ hna.de (پاراگراف‌های <article> رندرشده در سرور؛ عنوان/خلاصه/تاریخ/نویسنده از JSON-LD)",st:"Volltext eines Artikels von hna.de (serverseitig gerenderte <article>-Absätze; Titel/Teaser/Datum/Autor aus JSON-LD)"},
+   {n:"hna_health",s:"Reachability probe of the hna.de RSS feed",sf:"بررسی دسترسی فید RSS سایت hna.de",st:"Erreichbarkeitsprüfung des RSS-Feeds von hna.de"}
   ]}
 ];
 const TOTAL_TOOLS = SERVERS.reduce((a,s)=>a+s.tools.length,0);
@@ -1490,7 +1644,7 @@ fa:{
  about_title:"دربارهٔ Germany MCP", about_sub:"یک کاتالوگ مستقل و متن‌باز — مرجع کامل سرورهای MCP آلمان.",
  about_mission_t:"مأموریت ما", about_mission_d:"ساختن مرجع کامل و قابل‌اعتماد برای سرویس‌های وب آلمان: هر سرویس مهم یک سرور MCP فقط‌خواندنی، سه‌زبانه و آزمایش‌شده داشته باشد — بدون ادعای تأییدنشده و بدون دادهٔ ساختگی.",
  about_builder_t:"سازنده", about_builder_d:"محمد عباسی — مدیر سئو و محصول در بن‌باما، و سازندهٔ ابزارهای متن‌باز برای اکوسیستم Claude. این کاتالوگ یک مرجع کامل است، نه مجموعه‌ای از نمونه‌کارها.",
- about_catalog_t:"کاتالوگ", about_catalog_d:"۳۶ سرور، ۱۸۳ ابزار، همه فقط‌خواندنی. کد همهٔ سرورها در گیت‌هاب است و هر سرور با تست‌های واقعی تأیید شده است.",
+ about_catalog_t:"کاتالوگ", about_catalog_d:"۴۶ سرور، ۲۴۷ ابزار، همه فقط‌خواندنی. کد همهٔ سرورها در گیت‌هاب است و هر سرور با تست‌های واقعی تأیید شده است.",
  contact_title:"تماس با ما", contact_sub:"برای سؤال، پیشنهاد یا گزارش مشکل از راه‌های زیر استفاده کن — پیام مستقیم به گیت‌هاب می‌رسد.", contact_gh_issue:"ثبت Issue در گیت‌هاب", contact_gh_profile:"پروفایل گیت‌هاب",
  dash_go:"رفتن به بازارچه",
  fav_title:"علاقه‌مندی‌ها", fav_sub:"سرورها و مهارت‌هایی که ستاره‌دار کرده‌ای — در همین مرورگر ذخیره می‌شوند.",
@@ -1607,7 +1761,7 @@ de:{
  about_title:"Über Germany MCP", about_sub:"Ein unabhängiger Open-Source-Katalog — die vollständige Referenz für Deutschland-MCP-Server.",
  about_mission_t:"Unsere Mission", about_mission_d:"Die vollständige, vertrauenswürdige Referenz für deutsche Webdienste zu bauen: Jeder wichtige Dienst bekommt einen Nur-Lesen-, dreisprachigen und getesteten MCP-Server — keine ungeprüften Behauptungen und keine erfundenen Daten.",
  about_builder_t:"Der Erbauer", about_builder_d:"Mohammad Abbasi — SEO- und Produktmanager bei Bonbama und Erbauer von Open-Source-Tools für das Claude-Ökosystem. Dieser Katalog ist eine vollständige Referenz, kein Schaufenster.",
- about_catalog_t:"Der Katalog", about_catalog_d:"36 Server, 183 Tools — alle nur lesbar. Der Code aller Server ist auf GitHub, und jeder Server wurde mit echten Tests geprüft.",
+ about_catalog_t:"Der Katalog", about_catalog_d:"46 Server, 247 Tools — alle nur lesbar. Der Code aller Server ist auf GitHub, und jeder Server wurde mit echten Tests geprüft.",
  contact_title:"Kontakt", contact_sub:"Für Fragen, Vorschläge oder Fehlermeldungen nutze die Links unten — deine Nachricht geht direkt an GitHub.",
  contact_gh_issue:"Issue auf GitHub öffnen", contact_gh_profile:"GitHub-Profil",
  dash_go:"Zum Marktplatz",
@@ -1727,7 +1881,7 @@ en:{
  about_title:"About Germany MCP", about_sub:"An independent, open-source catalog — the complete reference for Germany MCP servers.",
  about_mission_t:"Our mission", about_mission_d:"To build the complete, trustworthy reference for German web services: every major service gets a read-only, trilingual, tested MCP server — no unverified claims and no fabricated data.",
  about_builder_t:"The builder", about_builder_d:"Mohammad Abbasi — SEO and Product Manager at Bonbama, and builder of open-source tools for the Claude ecosystem. This catalog is a complete reference, not a showcase.",
- about_catalog_t:"The catalog", about_catalog_d:"36 servers, 183 tools — all read-only. Every server's code is on GitHub and each server is verified with real tests.",
+ about_catalog_t:"The catalog", about_catalog_d:"46 servers, 247 tools — all read-only. Every server's code is on GitHub and each server is verified with real tests.",
  contact_title:"Contact Us", contact_sub:"For questions, suggestions or bug reports, use the links below — your message goes straight to GitHub.", contact_gh_issue:"Open an issue on GitHub", contact_gh_profile:"GitHub profile",
  dash_go:"Go to marketplace",
  fav_title:"Favorites", fav_sub:"Servers and skills you starred — stored in this browser.",
@@ -2963,7 +3117,7 @@ en:{
 function nt(k){ const d = NT[state.lang]||NT.en; return d[k]!==undefined?d[k]:(NT.en[k]!==undefined?NT.en[k]:k); }
 
 /* ================= PORT 2026-11-18 — new features (no-backend) ================= */
-const BUILD_DATE = "2026-11-27";
+const BUILD_DATE = "2026-12-07";
 const REPO_URL = "https://github.com/mohammad-abbasi-sh/germany-mcp";
 const SITE_URL = "https://mohammad-abbasi-sh.github.io/germany-mcp/";
 function isOfficial(s){ return /official|api/i.test(s.desc||""); }

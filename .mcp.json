@@ -275,6 +275,12 @@
       "args": [
         "hna-mcp"
       ]
+    },
+    "op-online": {
+      "command": "uvx",
+      "args": [
+        "op-online-mcp"
+      ]
     }
   }
 }

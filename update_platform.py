@@ -129,6 +129,8 @@ SERVER_META = {
                "featured": False, "added": 45},
     "hna-mcp": {"cat": "news", "color": "#8C1D2F", "letter": "📰",
                "featured": False, "added": 46},
+    "op-online-mcp": {"cat": "news", "color": "#9A3412", "letter": "📰",
+               "featured": False, "added": 47},
 }
 
 # FA/DE authorship: desc_fa, desc_de, and per-tool (sf, st) keyed by tool name.
@@ -609,6 +611,18 @@ TRANSLATIONS = {
   "hna_sections": ("بخش‌های hna.de با آدرس فیدهای رسمی RSS آن‌ها", "Die Rubriken von hna.de mit ihren offiziellen RSS-Feed-URLs"),
   "hna_get_article": ("متن کامل یک مقالهٔ hna.de (پاراگراف‌های <article> رندرشده در سرور؛ عنوان/خلاصه/تاریخ/نویسنده از JSON-LD)", "Volltext eines Artikels von hna.de (serverseitig gerenderte <article>-Absätze; Titel/Teaser/Datum/Autor aus JSON-LD)"),
   "hna_health": ("بررسی دسترسی فید RSS سایت hna.de", "Erreichbarkeitsprüfung des RSS-Feeds von hna.de"),
+ }},
+"op-online-mcp": {
+ "desc_fa": "op-online.de — روزنامهٔ «اوفنباخ-پست»، روزنامهٔ منطقه‌ای اوفنباخ (بدون کلید): تازه‌ترین خبرها، خبرها بر اساس بخش، جست‌وجوی کلیدواژه، خبرها بر اساس نویسنده، فهرست بخش‌ها و متن کامل مقالات.",
+ "desc_de": "op-online.de — die Offenbach-Post, die Offenbacher Regionalzeitung (kein Schlüssel): neueste Meldungen, Nachrichten nach Rubrik, Stichwortsuche, Nachrichten nach Autor, Rubrikenverzeichnis und Artikeltexte.",
+ "tools": {
+  "op_online_latest": ("تازه‌ترین خبرهای op-online.de، جدیدترین اول", "Neueste Meldungen von op-online.de, neueste zuerst"),
+  "op_online_by_section": ("تازه‌ترین خبرهای op-online.de از یک بخش (سیاست، ورزش، اقتصاد، مصرف‌کننده، هسن، اوفنباخ)", "Neueste Meldungen von op-online.de aus einer Rubrik (Politik, Sport, Wirtschaft, Verbraucher, Hessen, Offenbach)"),
+  "op_online_search_news": ("جست‌وجوی خبرهای op-online.de با کلیدواژه در فیدهای رسمی RSS", "Nachrichtensuche nach Stichwort in den offiziellen RSS-Feeds von op-online.de"),
+  "op_online_by_author": ("تازه‌ترین خبرهای op-online.de از یک نویسنده (فیلد dc:creator فیدها)", "Neueste Meldungen von op-online.de von einem Autor (das dc:creator-Feld der Feeds)"),
+  "op_online_sections": ("بخش‌های op-online.de با آدرس فیدهای رسمی RSS آن‌ها", "Die Rubriken von op-online.de mit ihren offiziellen RSS-Feed-URLs"),
+  "op_online_get_article": ("متن کامل یک مقالهٔ op-online.de (پاراگراف‌های <article> رندرشده در سرور؛ عنوان/خلاصه/تاریخ/نویسنده از JSON-LD)", "Volltext eines Artikels von op-online.de (serverseitig gerenderte <article>-Absätze; Titel/Teaser/Datum/Autor aus JSON-LD)"),
+  "op_online_health": ("بررسی دسترسی فید RSS سایت op-online.de", "Erreichbarkeitsprüfung des RSS-Feeds von op-online.de"),
  }},
 }
 

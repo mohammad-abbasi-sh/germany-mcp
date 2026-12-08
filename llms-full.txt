@@ -1,6 +1,6 @@
 # Germany MCP — full catalog
 
-Generated 2026-12-07T10:36:47Z. 46 read-only MCP servers (247 tools) for German web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-12-08T10:50:01Z. 47 read-only MCP servers (254 tools) for German web services. Every server runs locally with uvx, no API key, no account.
 
 ## bundesliga-mcp
 
@@ -754,3 +754,21 @@ hna.de — Hessische/Niedersächsische Allgemeine (HNA), the Kassel regional dai
   - `hna_sections`: The hna.de sections with their official RSS feed URLs
   - `hna_get_article`: Full text of an hna.de article (server-rendered <article> paragraphs; JSON-LD headline/teaser/date/author)
   - `hna_health`: Reachability probe of the hna.de RSS feed
+
+## op-online-mcp
+
+op-online.de — Offenbach-Post, the Offenbach regional daily (no key): latest news, news by section, search, news by author, sections directory & full article text.
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/op-online-mcp
+- PyPI: https://pypi.org/project/op-online-mcp/
+- Install: `claude mcp add --transport stdio --scope user op-online -- uvx op-online-mcp`
+- Tools (7):
+
+  - `op_online_latest`: Latest op-online.de news, newest first
+  - `op_online_by_section`: Latest op-online.de news from one section (politik, sport, wirtschaft, verbraucher, hessen, offenbach)
+  - `op_online_search_news`: Search op-online.de news by keyword across the official main + section RSS feeds
+  - `op_online_by_author`: Latest op-online.de news by one author (the feeds' dc:creator field)
+  - `op_online_sections`: The op-online.de sections with their official RSS feed URLs
+  - `op_online_get_article`: Full text of an op-online.de article (server-rendered <article> paragraphs; JSON-LD headline/teaser/date/author)
+  - `op_online_health`: Reachability probe of the op-online.de RSS feed

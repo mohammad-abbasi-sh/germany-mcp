@@ -1,6 +1,6 @@
 # Germany MCP
 
-> 46 read-only MCP servers (247 tools) for German web services — news, weather, transport, open data, finance, housing, sports and more. Every server runs locally with uvx, no API key, no account.
+> 47 read-only MCP servers (254 tools) for German web services — news, weather, transport, open data, finance, housing, sports and more. Every server runs locally with uvx, no API key, no account.
 
 ## Servers
 
@@ -50,6 +50,7 @@
 - [stadt-bremerhaven-mcp](https://github.com/mohammad-abbasi-sh/stadt-bremerhaven-mcp): stadt-bremerhaven.de — Caschys Blog, the German tech blog by Carsten Knobloch since 2005 (no key): latest news, news by topic, search, news by author, topics directory & full article text. (6 tools) — details + Markdown version: https://mohammad-abbasi-sh.github.io/germany-mcp/#/en/tool/stadt-bremerhaven-mcp
 - [augsburger-allgemeine-mcp](https://github.com/mohammad-abbasi-sh/augsburger-allgemeine-mcp): augsburger-allgemeine.de — Augsburger Allgemeine, one of Germany's biggest regional newspapers (no key): latest news, news by topic, search, videos, topics directory & full article text. (6 tools) — details + Markdown version: https://mohammad-abbasi-sh.github.io/germany-mcp/#/en/tool/augsburger-allgemeine-mcp
 - [hna-mcp](https://github.com/mohammad-abbasi-sh/hna-mcp): hna.de — Hessische/Niedersächsische Allgemeine (HNA), the Kassel regional daily (no key): latest news, news by section, search, news by author, sections directory & full article text. (7 tools) — details + Markdown version: https://mohammad-abbasi-sh.github.io/germany-mcp/#/en/tool/hna-mcp
+- [op-online-mcp](https://github.com/mohammad-abbasi-sh/op-online-mcp): op-online.de — Offenbach-Post, the Offenbach regional daily (no key): latest news, news by section, search, news by author, sections directory & full article text. (7 tools) — details + Markdown version: https://mohammad-abbasi-sh.github.io/germany-mcp/#/en/tool/op-online-mcp
 
 ## Data files
 

@@ -1449,6 +1449,44 @@
      "summary": "Reachability probe of the hna.de RSS feed"
     }
    ]
+  },
+  {
+   "description": "op-online.de — Offenbach-Post, the Offenbach regional daily (no key): latest news, news by section, search, news by author, sections directory & full article text.",
+   "name": "op-online-mcp",
+   "pypi": "op-online-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/op-online-mcp",
+   "title": "op-online.de — latest news, sections, search, authors & article text",
+   "title_de": "op-online.de — neueste Meldungen, Rubriken, Suche, Autoren & Artikeltexte",
+   "tools": [
+    {
+     "name": "op_online_latest",
+     "summary": "Latest op-online.de news, newest first"
+    },
+    {
+     "name": "op_online_by_section",
+     "summary": "Latest op-online.de news from one section (politik, sport, wirtschaft, verbraucher, hessen, offenbach)"
+    },
+    {
+     "name": "op_online_search_news",
+     "summary": "Search op-online.de news by keyword across the official main + section RSS feeds"
+    },
+    {
+     "name": "op_online_by_author",
+     "summary": "Latest op-online.de news by one author (the feeds' dc:creator field)"
+    },
+    {
+     "name": "op_online_sections",
+     "summary": "The op-online.de sections with their official RSS feed URLs"
+    },
+    {
+     "name": "op_online_get_article",
+     "summary": "Full text of an op-online.de article (server-rendered <article> paragraphs; JSON-LD headline/teaser/date/author)"
+    },
+    {
+     "name": "op_online_health",
+     "summary": "Reachability probe of the op-online.de RSS feed"
+    }
+   ]
   }
  ]
 }

@@ -1487,6 +1487,44 @@
      "summary": "Reachability probe of the op-online.de RSS feed"
     }
    ]
+  },
+  {
+   "description": "kreiszeitung.de — Kreiszeitung (Syke), the Ippen-group regional daily for the Diepholz district and the Bremen area (no key): latest news, news by section, search, news by author, sections directory & full article text.",
+   "name": "kreiszeitung-mcp",
+   "pypi": "kreiszeitung-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/kreiszeitung-mcp",
+   "title": "kreiszeitung.de — latest news, sections, search, authors & article text",
+   "title_de": "kreiszeitung.de — neueste Meldungen, Rubriken, Suche, Autoren & Artikeltexte",
+   "tools": [
+    {
+     "name": "kreiszeitung_latest",
+     "summary": "Latest kreiszeitung.de news, newest first"
+    },
+    {
+     "name": "kreiszeitung_by_section",
+     "summary": "Latest kreiszeitung.de news from one section (politik, sport, lokales, deutschland, welt, wirtschaft, kultur, verbraucher, wissen, boulevard, leben)"
+    },
+    {
+     "name": "kreiszeitung_search_news",
+     "summary": "Search kreiszeitung.de news by keyword across the official main + section RSS feeds"
+    },
+    {
+     "name": "kreiszeitung_by_author",
+     "summary": "Latest kreiszeitung.de news by one author (the feeds' dc:creator field)"
+    },
+    {
+     "name": "kreiszeitung_sections",
+     "summary": "The kreiszeitung.de sections with their official RSS feed URLs"
+    },
+    {
+     "name": "kreiszeitung_get_article",
+     "summary": "Full text of a kreiszeitung.de article (server-rendered <article> paragraphs; JSON-LD headline/teaser/date/author)"
+    },
+    {
+     "name": "kreiszeitung_health",
+     "summary": "Reachability probe of the kreiszeitung.de RSS feed"
+    }
+   ]
   }
  ]
 }

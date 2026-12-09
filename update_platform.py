@@ -131,6 +131,8 @@ SERVER_META = {
                "featured": False, "added": 46},
     "op-online-mcp": {"cat": "news", "color": "#9A3412", "letter": "📰",
                "featured": False, "added": 47},
+    "kreiszeitung-mcp": {"cat": "news", "color": "#14532D", "letter": "📰",
+               "featured": False, "added": 48},
 }
 
 # FA/DE authorship: desc_fa, desc_de, and per-tool (sf, st) keyed by tool name.
@@ -623,6 +625,18 @@ TRANSLATIONS = {
   "op_online_sections": ("بخش‌های op-online.de با آدرس فیدهای رسمی RSS آن‌ها", "Die Rubriken von op-online.de mit ihren offiziellen RSS-Feed-URLs"),
   "op_online_get_article": ("متن کامل یک مقالهٔ op-online.de (پاراگراف‌های <article> رندرشده در سرور؛ عنوان/خلاصه/تاریخ/نویسنده از JSON-LD)", "Volltext eines Artikels von op-online.de (serverseitig gerenderte <article>-Absätze; Titel/Teaser/Datum/Autor aus JSON-LD)"),
   "op_online_health": ("بررسی دسترسی فید RSS سایت op-online.de", "Erreichbarkeitsprüfung des RSS-Feeds von op-online.de"),
+ }},
+"kreiszeitung-mcp": {
+ "desc_fa": "kreiszeitung.de — روزنامهٔ «کرایس‌تسایتونگ» (زیکه)، روزنامهٔ منطقه‌ای ناحیهٔ دیپهولتس و منطقهٔ برمن (گروه ایپن، بدون کلید): تازه‌ترین خبرها، خبرها بر اساس بخش، جست‌وجوی کلیدواژه، خبرها بر اساس نویسنده، فهرست بخش‌ها و متن کامل مقالات.",
+ "desc_de": "kreiszeitung.de — die Kreiszeitung (Syke), die Regionalzeitung der Ippen-Gruppe für den Landkreis Diepholz und den Raum Bremen (kein Schlüssel): neueste Meldungen, Nachrichten nach Rubrik, Stichwortsuche, Nachrichten nach Autor, Rubrikenverzeichnis und Artikeltexte.",
+ "tools": {
+  "kreiszeitung_latest": ("تازه‌ترین خبرهای kreiszeitung.de، جدیدترین اول", "Neueste Meldungen von kreiszeitung.de, neueste zuerst"),
+  "kreiszeitung_by_section": ("تازه‌ترین خبرهای kreiszeitung.de از یک بخش (سیاست، ورزش، محلی، آلمان، جهان، اقتصاد، فرهنگ، مصرف‌کننده، دانش، بلوار، زندگی)", "Neueste Meldungen von kreiszeitung.de aus einer Rubrik (Politik, Sport, Lokales, Deutschland, Welt, Wirtschaft, Kultur, Verbraucher, Wissen, Boulevard, Leben)"),
+  "kreiszeitung_search_news": ("جست‌وجوی خبرهای kreiszeitung.de با کلیدواژه در فیدهای رسمی RSS", "Nachrichtensuche nach Stichwort in den offiziellen RSS-Feeds von kreiszeitung.de"),
+  "kreiszeitung_by_author": ("تازه‌ترین خبرهای kreiszeitung.de از یک نویسنده (فیلد dc:creator فیدها)", "Neueste Meldungen von kreiszeitung.de von einem Autor (das dc:creator-Feld der Feeds)"),
+  "kreiszeitung_sections": ("بخش‌های kreiszeitung.de با آدرس فیدهای رسمی RSS آن‌ها", "Die Rubriken von kreiszeitung.de mit ihren offiziellen RSS-Feed-URLs"),
+  "kreiszeitung_get_article": ("متن کامل یک مقالهٔ kreiszeitung.de (پاراگراف‌های <article> رندرشده در سرور؛ عنوان/خلاصه/تاریخ/نویسنده از JSON-LD)", "Volltext eines Artikels von kreiszeitung.de (serverseitig gerenderte <article>-Absätze; Titel/Teaser/Datum/Autor aus JSON-LD)"),
+  "kreiszeitung_health": ("بررسی دسترسی فید RSS سایت kreiszeitung.de", "Erreichbarkeitsprüfung des RSS-Feeds von kreiszeitung.de"),
  }},
 }
 

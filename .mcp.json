@@ -281,6 +281,12 @@
       "args": [
         "op-online-mcp"
       ]
+    },
+    "kreiszeitung": {
+      "command": "uvx",
+      "args": [
+        "kreiszeitung-mcp"
+      ]
     }
   }
 }

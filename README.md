@@ -58,6 +58,7 @@ Agents can't use what they can't reach. This catalog gives AI agents live access
 | [augsburger-allgemeine-mcp](https://github.com/mohammad-abbasi-sh/augsburger-allgemeine-mcp) | augsburger-allgemeine.de — Augsburger Allgemeine, one of Germany's biggest regional newspapers: latest news, news by topic, search, videos & article text | 6 | `uvx augsburger-allgemeine-mcp==0.1.0` |
 | [hna-mcp](https://github.com/mohammad-abbasi-sh/hna-mcp) | hna.de — Hessische/Niedersächsische Allgemeine (HNA), the Kassel regional daily: latest news, news by section, search, news by author & article text | 7 | `uvx hna-mcp==0.1.0` |
 | [op-online-mcp](https://github.com/mohammad-abbasi-sh/op-online-mcp) | op-online.de — Offenbach-Post, the Offenbach regional daily: latest news, news by section, search, news by author & article text | 7 | `uvx op-online-mcp==0.1.0` |
+| [kreiszeitung-mcp](https://github.com/mohammad-abbasi-sh/kreiszeitung-mcp) | kreiszeitung.de — Kreiszeitung (Syke), the Ippen-group regional daily for the Diepholz district and the Bremen area: latest news, news by section, search, news by author & article text | 7 | `uvx kreiszeitung-mcp==0.1.0` |
 
 *One new server every day. Each server ships with tests, fixtures and trilingual docs. 46 servers live — and the queue keeps growing (see the build queue).*
 

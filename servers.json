@@ -1525,6 +1525,44 @@
      "summary": "Reachability probe of the kreiszeitung.de RSS feed"
     }
    ]
+  },
+  {
+   "description": "ksta.de — Kölner Stadt-Anzeiger, the daily newspaper with the largest circulation in the Cologne–Bonn Metropolitan Region (no key): latest news, news by section, search, news by author, sections directory & full article text.",
+   "name": "ksta-mcp",
+   "pypi": "ksta-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/ksta-mcp",
+   "title": "ksta.de — latest news, sections, search, authors & article text",
+   "title_de": "ksta.de — neueste Meldungen, Rubriken, Suche, Autoren & Artikeltexte",
+   "tools": [
+    {
+     "name": "ksta_latest",
+     "summary": "Latest ksta.de news, newest first"
+    },
+    {
+     "name": "ksta_by_section",
+     "summary": "Latest ksta.de news from one section (politik, wirtschaft, sport, kultur-medien, panorama, koeln, region, 1-fc-koeln, fussball, rhein-sieg-bonn, leverkusen, rhein-berg, rhein-erft, oberberg, euskirchen-eifel, gesundheit)"
+    },
+    {
+     "name": "ksta_search_news",
+     "summary": "Search ksta.de news by keyword across the official main + section RSS feeds"
+    },
+    {
+     "name": "ksta_by_author",
+     "summary": "Latest ksta.de news by one author (the feeds' dc:creator field)"
+    },
+    {
+     "name": "ksta_sections",
+     "summary": "The ksta.de sections with their official RSS feed URLs"
+    },
+    {
+     "name": "ksta_get_article",
+     "summary": "Full text of a ksta.de article (the page's JSON-LD NewsArticle articleBody, with server-rendered <article> paragraphs as fallback)"
+    },
+    {
+     "name": "ksta_health",
+     "summary": "Reachability probe of the ksta.de RSS feed"
+    }
+   ]
   }
  ]
 }

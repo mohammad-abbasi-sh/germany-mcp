@@ -59,6 +59,7 @@ Agents can't use what they can't reach. This catalog gives AI agents live access
 | [hna-mcp](https://github.com/mohammad-abbasi-sh/hna-mcp) | hna.de — Hessische/Niedersächsische Allgemeine (HNA), the Kassel regional daily: latest news, news by section, search, news by author & article text | 7 | `uvx hna-mcp==0.1.0` |
 | [op-online-mcp](https://github.com/mohammad-abbasi-sh/op-online-mcp) | op-online.de — Offenbach-Post, the Offenbach regional daily: latest news, news by section, search, news by author & article text | 7 | `uvx op-online-mcp==0.1.0` |
 | [kreiszeitung-mcp](https://github.com/mohammad-abbasi-sh/kreiszeitung-mcp) | kreiszeitung.de — Kreiszeitung (Syke), the Ippen-group regional daily for the Diepholz district and the Bremen area: latest news, news by section, search, news by author & article text | 7 | `uvx kreiszeitung-mcp==0.1.0` |
+| [ksta-mcp](https://github.com/mohammad-abbasi-sh/ksta-mcp) | ksta.de — Kölner Stadt-Anzeiger, the daily with the largest circulation in the Cologne–Bonn Metropolitan Region: latest news, news by section, search, news by author & article text | 7 | `uvx ksta-mcp==0.1.0` |
 
 *One new server every day. Each server ships with tests, fixtures and trilingual docs. 46 servers live — and the queue keeps growing (see the build queue).*
 

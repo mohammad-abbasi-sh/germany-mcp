@@ -287,6 +287,12 @@
       "args": [
         "kreiszeitung-mcp"
       ]
+    },
+    "ksta": {
+      "command": "uvx",
+      "args": [
+        "ksta-mcp"
+      ]
     }
   }
 }

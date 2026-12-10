@@ -1,6 +1,6 @@
 # Germany MCP — full catalog
 
-Generated 2026-12-09T10:41:44Z. 48 read-only MCP servers (261 tools) for German web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-12-10T10:41:16Z. 49 read-only MCP servers (268 tools) for German web services. Every server runs locally with uvx, no API key, no account.
 
 ## bundesliga-mcp
 
@@ -790,3 +790,21 @@ kreiszeitung.de — Kreiszeitung (Syke), the Ippen-group regional daily for the 
   - `kreiszeitung_sections`: The kreiszeitung.de sections with their official RSS feed URLs
   - `kreiszeitung_get_article`: Full text of a kreiszeitung.de article (server-rendered <article> paragraphs; JSON-LD headline/teaser/date/author)
   - `kreiszeitung_health`: Reachability probe of the kreiszeitung.de RSS feed
+
+## ksta-mcp
+
+ksta.de — Kölner Stadt-Anzeiger, the daily newspaper with the largest circulation in the Cologne–Bonn Metropolitan Region (no key): latest news, news by section, search, news by author, sections directory & full article text.
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/ksta-mcp
+- PyPI: https://pypi.org/project/ksta-mcp/
+- Install: `claude mcp add --transport stdio --scope user ksta -- uvx ksta-mcp`
+- Tools (7):
+
+  - `ksta_latest`: Latest ksta.de news, newest first
+  - `ksta_by_section`: Latest ksta.de news from one section (politik, wirtschaft, sport, kultur-medien, panorama, koeln, region, 1-fc-koeln, fussball, rhein-sieg-bonn, leverkusen, rhein-berg, rhein-erft, oberberg, euskirchen-eifel, gesundheit)
+  - `ksta_search_news`: Search ksta.de news by keyword across the official main + section RSS feeds
+  - `ksta_by_author`: Latest ksta.de news by one author (the feeds' dc:creator field)
+  - `ksta_sections`: The ksta.de sections with their official RSS feed URLs
+  - `ksta_get_article`: Full text of a ksta.de article (the page's JSON-LD NewsArticle articleBody, with server-rendered <article> paragraphs as fallback)
+  - `ksta_health`: Reachability probe of the ksta.de RSS feed

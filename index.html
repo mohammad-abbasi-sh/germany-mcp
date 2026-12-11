@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101A36">
 <title>Germany MCP — Connect AI to the World</title>
-<meta name="description" content="Germany MCP: the complete reference for unofficial read-only MCP servers for German web services — 49 servers, 268 tools, in English, Deutsch and فارسی.">
+<meta name="description" content="Germany MCP: the complete reference for unofficial read-only MCP servers for German web services — 50 servers, 275 tools, in English, Deutsch and فارسی.">
 <link rel="canonical" href="https://mohammad-abbasi-sh.github.io/germany-mcp/">
 <link rel="icon" href="favicon.ico">
 <link rel="alternate" hreflang="fa" href="#/fa/">
@@ -13,7 +13,7 @@
 <link rel="alternate" hreflang="x-default" href="#/en/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Germany MCP — Connect AI to the World">
-<meta property="og:description" content="Unofficial read-only MCP servers for German web services: football, news, media, weather, transport and open data. 49 servers, 268 tools. English, Deutsch, فارسی.">
+<meta property="og:description" content="Unofficial read-only MCP servers for German web services: football, news, media, weather, transport and open data. 50 servers, 275 tools. English, Deutsch, فارسی.">
 <meta property="og:image" content="https://mohammad-abbasi-sh.github.io/germany-mcp/og-image.png">
 <meta name="twitter:image" content="https://mohammad-abbasi-sh.github.io/germany-mcp/og-image.png">
 <meta property="og:locale" content="fa_IR">
@@ -21,12 +21,12 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Germany MCP — Connect AI to the World">
-<meta name="twitter:description" content="Unofficial read-only MCP servers for German web services. 49 servers, 268 tools. EN / DE / FA.">
+<meta name="twitter:description" content="Unofficial read-only MCP servers for German web services. 50 servers, 275 tools. EN / DE / FA.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Vazirmatn:wght@400;500;700;800;900&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"Germany MCP","alternateName":"Germany MCP Catalog","url":"https://mohammad-abbasi-sh.github.io/germany-mcp/","inLanguage":["fa","de","en"],"description":"Unofficial read-only MCP servers for German web services: 49 servers, 268 tools.","creator":{"@type":"Person","name":"Mohammad Abbasi","url":"https://github.com/mohammad-abbasi-sh"},"potentialAction":{"@type":"SearchAction","target":"https://mohammad-abbasi-sh.github.io/germany-mcp/#/en/ask/{search_term_string}","query-input":"required name=search_term_string"}}
+{"@context":"https://schema.org","@type":"WebSite","name":"Germany MCP","alternateName":"Germany MCP Catalog","url":"https://mohammad-abbasi-sh.github.io/germany-mcp/","inLanguage":["fa","de","en"],"description":"Unofficial read-only MCP servers for German web services: 50 servers, 275 tools.","creator":{"@type":"Person","name":"Mohammad Abbasi","url":"https://github.com/mohammad-abbasi-sh"},"potentialAction":{"@type":"SearchAction","target":"https://mohammad-abbasi-sh.github.io/germany-mcp/#/en/ask/{search_term_string}","query-input":"required name=search_term_string"}}
 </script>
 <script id="ld-dynamic" type="application/ld+json">{}</script>
 <style>
@@ -1363,6 +1363,22 @@ const SERVERS = [
    {n:"ksta_sections",s:"The ksta.de sections with their official RSS feed URLs",sf:"بخش‌های ksta.de با آدرس فیدهای رسمی RSS آن‌ها",st:"Die Rubriken von ksta.de mit ihren offiziellen RSS-Feed-URLs"},
    {n:"ksta_get_article",s:"Full text of a ksta.de article (the page's JSON-LD NewsArticle articleBody, with server-rendered <article> paragraphs as fallback)",sf:"متن کامل یک مقالهٔ ksta.de (articleBody از JSON-LD؛ پاراگراف‌های <article> رندرشده در سرور به‌عنوان جایگزین)",st:"Volltext eines Artikels von ksta.de (articleBody aus JSON-LD; serverseitig gerenderte <article>-Absätze als Fallback)"},
    {n:"ksta_health",s:"Reachability probe of the ksta.de RSS feed",sf:"بررسی دسترسی فید RSS سایت ksta.de",st:"Erreichbarkeitsprüfung des RSS-Feeds von ksta.de"}
+  ]},
+{ id:"derwesten-mcp", cat:"news", color:"#0B3D91", letter:"📰", featured:false, added:50,
+  title:"derwesten.de — latest news, topics, search, authors & article text",
+  title_de:"derwesten.de — neueste Meldungen, Themen, Suche, Autoren & Artikeltexte",
+  desc:"derwesten.de — DER WESTEN, Funke's digital news brand for NRW and the Ruhr, the online home of the WAZ (no key): latest news, news by topic, search, news by author, topics directory & full article text.",
+  desc_fa:"derwesten.de — «در وستن»، برند خبری دیجیتال فونکه برای نوردراین-وستفالن و روهر، خانهٔ آنلاین WAZ (بدون کلید): تازه‌ترین خبرها، خبرها بر اساس موضوع، جست‌وجوی کلیدواژه، خبرها بر اساس نویسنده، فهرست موضوع‌ها و متن کامل مقالات.",
+  desc_de:"derwesten.de — DER WESTEN, Funkes digitale Nachrichtenmarke für NRW und das Ruhrgebiet, das Online-Zuhause der WAZ (kein Schlüssel): neueste Meldungen, Nachrichten nach Thema, Stichwortsuche, Nachrichten nach Autor, Themenverzeichnis und Artikeltexte.",
+  repo:"https://github.com/mohammad-abbasi-sh/derwesten-mcp", pypi:"derwesten-mcp",
+  tools:[
+   {n:"derwesten_latest",s:"Latest derwesten.de news, newest first",sf:"تازه‌ترین خبرهای derwesten.de، جدیدترین اول",st:"Neueste Meldungen von derwesten.de, neueste zuerst"},
+   {n:"derwesten_by_topic",s:"Latest derwesten.de news about one topic (Politik, Region, BVB, S04, Verbraucher, Deals, ...)",sf:"تازه‌ترین خبرهای derwesten.de دربارهٔ یک موضوع (سیاست، منطقه، BVB، شالکه، مصرف‌کننده، تخفیف‌ها و…)",st:"Neueste Meldungen von derwesten.de zu einem Thema (Politik, Region, BVB, S04, Verbraucher, Deals, ...)"},
+   {n:"derwesten_search_news",s:"Search derwesten.de news by keyword across the official RSS feed",sf:"جست‌وجوی خبرهای derwesten.de با کلیدواژه در فید رسمی RSS",st:"Nachrichtensuche nach Stichwort im offiziellen RSS-Feed von derwesten.de"},
+   {n:"derwesten_by_author",s:"Latest derwesten.de news by one author (the feed's dc:creator field)",sf:"تازه‌ترین خبرهای derwesten.de از یک نویسنده (فیلد dc:creator فید)",st:"Neueste Meldungen von derwesten.de von einem Autor (das dc:creator-Feld des Feeds)"},
+   {n:"derwesten_topics",s:"The derwesten.de topics with their item counts",sf:"موضوع‌های derwesten.de با تعداد موردها",st:"Die Themen von derwesten.de mit Anzahl der Einträge"},
+   {n:"derwesten_get_article",s:"Full text of a derwesten.de article (the server-rendered <article> paragraphs)",sf:"متن کامل یک مقالهٔ derwesten.de (پاراگراف‌های <article> رندرشده در سرور)",st:"Volltext eines Artikels von derwesten.de (serverseitig gerenderte <article>-Absätze)"},
+   {n:"derwesten_health",s:"Reachability probe of the derwesten.de RSS feed",sf:"بررسی دسترسی فید RSS سایت derwesten.de",st:"Erreichbarkeitsprüfung des RSS-Feeds von derwesten.de"}
   ]}
 ];
 const TOTAL_TOOLS = SERVERS.reduce((a,s)=>a+s.tools.length,0);
@@ -1692,7 +1708,7 @@ fa:{
  about_title:"دربارهٔ Germany MCP", about_sub:"یک کاتالوگ مستقل و متن‌باز — مرجع کامل سرورهای MCP آلمان.",
  about_mission_t:"مأموریت ما", about_mission_d:"ساختن مرجع کامل و قابل‌اعتماد برای سرویس‌های وب آلمان: هر سرویس مهم یک سرور MCP فقط‌خواندنی، سه‌زبانه و آزمایش‌شده داشته باشد — بدون ادعای تأییدنشده و بدون دادهٔ ساختگی.",
  about_builder_t:"سازنده", about_builder_d:"محمد عباسی — مدیر سئو و محصول در بن‌باما، و سازندهٔ ابزارهای متن‌باز برای اکوسیستم Claude. این کاتالوگ یک مرجع کامل است، نه مجموعه‌ای از نمونه‌کارها.",
- about_catalog_t:"کاتالوگ", about_catalog_d:"۴۹ سرور، ۲۶۸ ابزار، همه فقط‌خواندنی. کد همهٔ سرورها در گیت‌هاب است و هر سرور با تست‌های واقعی تأیید شده است.",
+ about_catalog_t:"کاتالوگ", about_catalog_d:"۵۰ سرور، ۲۷۵ ابزار، همه فقط‌خواندنی. کد همهٔ سرورها در گیت‌هاب است و هر سرور با تست‌های واقعی تأیید شده است.",
  contact_title:"تماس با ما", contact_sub:"برای سؤال، پیشنهاد یا گزارش مشکل از راه‌های زیر استفاده کن — پیام مستقیم به گیت‌هاب می‌رسد.", contact_gh_issue:"ثبت Issue در گیت‌هاب", contact_gh_profile:"پروفایل گیت‌هاب",
  dash_go:"رفتن به بازارچه",
  fav_title:"علاقه‌مندی‌ها", fav_sub:"سرورها و مهارت‌هایی که ستاره‌دار کرده‌ای — در همین مرورگر ذخیره می‌شوند.",
@@ -1809,7 +1825,7 @@ de:{
  about_title:"Über Germany MCP", about_sub:"Ein unabhängiger Open-Source-Katalog — die vollständige Referenz für Deutschland-MCP-Server.",
  about_mission_t:"Unsere Mission", about_mission_d:"Die vollständige, vertrauenswürdige Referenz für deutsche Webdienste zu bauen: Jeder wichtige Dienst bekommt einen Nur-Lesen-, dreisprachigen und getesteten MCP-Server — keine ungeprüften Behauptungen und keine erfundenen Daten.",
  about_builder_t:"Der Erbauer", about_builder_d:"Mohammad Abbasi — SEO- und Produktmanager bei Bonbama und Erbauer von Open-Source-Tools für das Claude-Ökosystem. Dieser Katalog ist eine vollständige Referenz, kein Schaufenster.",
- about_catalog_t:"Der Katalog", about_catalog_d:"49 Server, 268 Tools — alle nur lesbar. Der Code aller Server ist auf GitHub, und jeder Server wurde mit echten Tests geprüft.",
+ about_catalog_t:"Der Katalog", about_catalog_d:"50 Server, 275 Tools — alle nur lesbar. Der Code aller Server ist auf GitHub, und jeder Server wurde mit echten Tests geprüft.",
  contact_title:"Kontakt", contact_sub:"Für Fragen, Vorschläge oder Fehlermeldungen nutze die Links unten — deine Nachricht geht direkt an GitHub.",
  contact_gh_issue:"Issue auf GitHub öffnen", contact_gh_profile:"GitHub-Profil",
  dash_go:"Zum Marktplatz",
@@ -1929,7 +1945,7 @@ en:{
  about_title:"About Germany MCP", about_sub:"An independent, open-source catalog — the complete reference for Germany MCP servers.",
  about_mission_t:"Our mission", about_mission_d:"To build the complete, trustworthy reference for German web services: every major service gets a read-only, trilingual, tested MCP server — no unverified claims and no fabricated data.",
  about_builder_t:"The builder", about_builder_d:"Mohammad Abbasi — SEO and Product Manager at Bonbama, and builder of open-source tools for the Claude ecosystem. This catalog is a complete reference, not a showcase.",
- about_catalog_t:"The catalog", about_catalog_d:"49 servers, 268 tools — all read-only. Every server's code is on GitHub and each server is verified with real tests.",
+ about_catalog_t:"The catalog", about_catalog_d:"50 servers, 275 tools — all read-only. Every server's code is on GitHub and each server is verified with real tests.",
  contact_title:"Contact Us", contact_sub:"For questions, suggestions or bug reports, use the links below — your message goes straight to GitHub.", contact_gh_issue:"Open an issue on GitHub", contact_gh_profile:"GitHub profile",
  dash_go:"Go to marketplace",
  fav_title:"Favorites", fav_sub:"Servers and skills you starred — stored in this browser.",
@@ -3165,7 +3181,7 @@ en:{
 function nt(k){ const d = NT[state.lang]||NT.en; return d[k]!==undefined?d[k]:(NT.en[k]!==undefined?NT.en[k]:k); }
 
 /* ================= PORT 2026-11-18 — new features (no-backend) ================= */
-const BUILD_DATE = "2026-12-10";
+const BUILD_DATE = "2026-12-11";
 const REPO_URL = "https://github.com/mohammad-abbasi-sh/germany-mcp";
 const SITE_URL = "https://mohammad-abbasi-sh.github.io/germany-mcp/";
 function isOfficial(s){ return /official|api/i.test(s.desc||""); }

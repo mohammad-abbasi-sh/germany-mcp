@@ -293,6 +293,12 @@
       "args": [
         "ksta-mcp"
       ]
+    },
+    "derwesten": {
+      "command": "uvx",
+      "args": [
+        "derwesten-mcp"
+      ]
     }
   }
 }

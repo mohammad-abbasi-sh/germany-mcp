@@ -1563,6 +1563,44 @@
      "summary": "Reachability probe of the ksta.de RSS feed"
     }
    ]
+  },
+  {
+   "description": "derwesten.de — DER WESTEN, Funke's digital news brand for NRW and the Ruhr, the online home of the WAZ (no key): latest news, news by topic, search, news by author, topics directory & full article text.",
+   "name": "derwesten-mcp",
+   "pypi": "derwesten-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/derwesten-mcp",
+   "title": "derwesten.de — latest news, topics, search, authors & article text",
+   "title_de": "derwesten.de — neueste Meldungen, Themen, Suche, Autoren & Artikeltexte",
+   "tools": [
+    {
+     "name": "derwesten_latest",
+     "summary": "Latest derwesten.de news, newest first"
+    },
+    {
+     "name": "derwesten_by_topic",
+     "summary": "Latest derwesten.de news about one topic (Politik, Region, BVB, S04, Verbraucher, Deals, ...)"
+    },
+    {
+     "name": "derwesten_search_news",
+     "summary": "Search derwesten.de news by keyword across the official RSS feed"
+    },
+    {
+     "name": "derwesten_by_author",
+     "summary": "Latest derwesten.de news by one author (the feed's dc:creator field)"
+    },
+    {
+     "name": "derwesten_topics",
+     "summary": "The derwesten.de topics with their item counts"
+    },
+    {
+     "name": "derwesten_get_article",
+     "summary": "Full text of a derwesten.de article (the server-rendered <article> paragraphs)"
+    },
+    {
+     "name": "derwesten_health",
+     "summary": "Reachability probe of the derwesten.de RSS feed"
+    }
+   ]
   }
  ]
 }

@@ -1601,6 +1601,48 @@
      "summary": "Reachability probe of the derwesten.de RSS feed"
     }
    ]
+  },
+  {
+   "description": "freiepresse.de — Freie Presse, East Germany's largest daily newspaper for Chemnitz, the Erzgebirge, Mittelsachsen, the Vogtland and Zwickau (no key): latest news, news by section and city, search, news by author, topics directory & article text (paywalled pieces return the published sample only).",
+   "name": "freiepresse-mcp",
+   "pypi": "freiepresse-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/freiepresse-mcp",
+   "title": "freiepresse.de — latest news, sections, cities, search, authors & article text",
+   "title_de": "freiepresse.de — neueste Meldungen, Ressorts, Städte, Suche, Autoren & Artikeltexte",
+   "tools": [
+    {
+     "name": "freiepresse_latest",
+     "summary": "Latest freiepresse.de news, newest first"
+    },
+    {
+     "name": "freiepresse_by_section",
+     "summary": "Latest freiepresse.de news from one section feed (Chemnitz, Erzgebirge, Vogtland, Sport, Kultur, Deutschland, ...)"
+    },
+    {
+     "name": "freiepresse_by_city",
+     "summary": "Latest freiepresse.de news about one city/place (Chemnitz, Freiberg, Flöha, Plauen, Zwickau, ...)"
+    },
+    {
+     "name": "freiepresse_search_news",
+     "summary": "Search freiepresse.de news by keyword across the official Atom feed"
+    },
+    {
+     "name": "freiepresse_by_author",
+     "summary": "Latest freiepresse.de news by one author (the Atom author field)"
+    },
+    {
+     "name": "freiepresse_topics",
+     "summary": "The freiepresse.de cities/topics with their item counts, plus the 14 section feeds"
+    },
+    {
+     "name": "freiepresse_get_article",
+     "summary": "Text of a freiepresse.de article (full body on free pieces; published sample only on paywalled ones)"
+    },
+    {
+     "name": "freiepresse_health",
+     "summary": "Reachability probe of the freiepresse.de Atom feed"
+    }
+   ]
   }
  ]
 }

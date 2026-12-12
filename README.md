@@ -61,6 +61,7 @@ Agents can't use what they can't reach. This catalog gives AI agents live access
 | [kreiszeitung-mcp](https://github.com/mohammad-abbasi-sh/kreiszeitung-mcp) | kreiszeitung.de — Kreiszeitung (Syke), the Ippen-group regional daily for the Diepholz district and the Bremen area: latest news, news by section, search, news by author & article text | 7 | `uvx kreiszeitung-mcp==0.1.0` |
 | [ksta-mcp](https://github.com/mohammad-abbasi-sh/ksta-mcp) | ksta.de — Kölner Stadt-Anzeiger, the daily with the largest circulation in the Cologne–Bonn Metropolitan Region: latest news, news by section, search, news by author & article text | 7 | `uvx ksta-mcp==0.1.0` |
 | [derwesten-mcp](https://github.com/mohammad-abbasi-sh/derwesten-mcp) | derwesten.de — DER WESTEN, Funke's digital news brand for NRW and the Ruhr, the online home of the WAZ: latest news, news by topic, search, news by author & article text | 7 | `uvx derwesten-mcp==0.1.0` |
+| [freiepresse-mcp](https://github.com/mohammad-abbasi-sh/freiepresse-mcp) | freiepresse.de — Freie Presse, East Germany's largest daily newspaper (Chemnitz, Erzgebirge, Vogtland, Zwickau): latest news, news by section and city, search, news by author & article text | 8 | `uvx freiepresse-mcp==0.1.0` |
 
 *One new server every day. Each server ships with tests, fixtures and trilingual docs. 46 servers live — and the queue keeps growing (see the build queue).*
 

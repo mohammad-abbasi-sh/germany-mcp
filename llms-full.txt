@@ -1,6 +1,6 @@
 # Germany MCP — full catalog
 
-Generated 2026-12-11T10:42:31Z. 50 read-only MCP servers (275 tools) for German web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-12-12T10:29:42Z. 51 read-only MCP servers (283 tools) for German web services. Every server runs locally with uvx, no API key, no account.
 
 ## bundesliga-mcp
 
@@ -826,3 +826,22 @@ derwesten.de — DER WESTEN, Funke's digital news brand for NRW and the Ruhr, th
   - `derwesten_topics`: The derwesten.de topics with their item counts
   - `derwesten_get_article`: Full text of a derwesten.de article (the server-rendered <article> paragraphs)
   - `derwesten_health`: Reachability probe of the derwesten.de RSS feed
+
+## freiepresse-mcp
+
+freiepresse.de — Freie Presse, East Germany's largest daily newspaper for Chemnitz, the Erzgebirge, Mittelsachsen, the Vogtland and Zwickau (no key): latest news, news by section and city, search, news by author, topics directory & article text (paywalled pieces return the published sample only).
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/freiepresse-mcp
+- PyPI: https://pypi.org/project/freiepresse-mcp/
+- Install: `claude mcp add --transport stdio --scope user freiepresse -- uvx freiepresse-mcp`
+- Tools (8):
+
+  - `freiepresse_latest`: Latest freiepresse.de news, newest first
+  - `freiepresse_by_section`: Latest freiepresse.de news from one section feed (Chemnitz, Erzgebirge, Vogtland, Sport, Kultur, Deutschland, ...)
+  - `freiepresse_by_city`: Latest freiepresse.de news about one city/place (Chemnitz, Freiberg, Flöha, Plauen, Zwickau, ...)
+  - `freiepresse_search_news`: Search freiepresse.de news by keyword across the official Atom feed
+  - `freiepresse_by_author`: Latest freiepresse.de news by one author (the Atom author field)
+  - `freiepresse_topics`: The freiepresse.de cities/topics with their item counts, plus the 14 section feeds
+  - `freiepresse_get_article`: Text of a freiepresse.de article (full body on free pieces; published sample only on paywalled ones)
+  - `freiepresse_health`: Reachability probe of the freiepresse.de Atom feed

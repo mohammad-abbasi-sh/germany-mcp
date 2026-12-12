@@ -299,6 +299,12 @@
       "args": [
         "derwesten-mcp"
       ]
+    },
+    "freiepresse": {
+      "command": "uvx",
+      "args": [
+        "freiepresse-mcp"
+      ]
     }
   }
 }

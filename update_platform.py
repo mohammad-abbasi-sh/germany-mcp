@@ -133,6 +133,12 @@ SERVER_META = {
                "featured": False, "added": 47},
     "kreiszeitung-mcp": {"cat": "news", "color": "#14532D", "letter": "📰",
                "featured": False, "added": 48},
+    "ksta-mcp": {"cat": "news", "color": "#1E3A8A", "letter": "📰",
+               "featured": False, "added": 49},
+    "derwesten-mcp": {"cat": "news", "color": "#0B3D91", "letter": "📰",
+               "featured": False, "added": 50},
+    "freiepresse-mcp": {"cat": "news", "color": "#B91C1C", "letter": "📰",
+               "featured": False, "added": 51},
 }
 
 # FA/DE authorship: desc_fa, desc_de, and per-tool (sf, st) keyed by tool name.
@@ -637,6 +643,43 @@ TRANSLATIONS = {
   "kreiszeitung_sections": ("بخش‌های kreiszeitung.de با آدرس فیدهای رسمی RSS آن‌ها", "Die Rubriken von kreiszeitung.de mit ihren offiziellen RSS-Feed-URLs"),
   "kreiszeitung_get_article": ("متن کامل یک مقالهٔ kreiszeitung.de (پاراگراف‌های <article> رندرشده در سرور؛ عنوان/خلاصه/تاریخ/نویسنده از JSON-LD)", "Volltext eines Artikels von kreiszeitung.de (serverseitig gerenderte <article>-Absätze; Titel/Teaser/Datum/Autor aus JSON-LD)"),
   "kreiszeitung_health": ("بررسی دسترسی فید RSS سایت kreiszeitung.de", "Erreichbarkeitsprüfung des RSS-Feeds von kreiszeitung.de"),
+ }},
+"ksta-mcp": {
+ "desc_fa": "ksta.de — روزنامهٔ «کلنر اشتات-آنتسایگر» (کلن)، روزنامهٔ روزانه با بیشترین تیراژ در منطقهٔ کلان‌شهری کلن–بن (بدون کلید): تازه‌ترین خبرها، خبرها بر اساس بخش، جست‌وجوی کلیدواژه، خبرها بر اساس نویسنده، فهرست بخش‌ها و متن کامل مقالات.",
+ "desc_de": "ksta.de — der Kölner Stadt-Anzeiger, die Tageszeitung mit der größten Auflage in der Metropolregion Köln–Bonn (kein Schlüssel): neueste Meldungen, Nachrichten nach Rubrik, Stichwortsuche, Nachrichten nach Autor, Rubrikenverzeichnis und Artikeltexte.",
+ "tools": {
+  "ksta_latest": ("تازه‌ترین خبرهای ksta.de، جدیدترین اول", "Neueste Meldungen von ksta.de, neueste zuerst"),
+  "ksta_by_section": ("تازه‌ترین خبرهای ksta.de از یک بخش (سیاست، اقتصاد، ورزش، فرهنگ و رسانه، پانوراما، کلن، منطقه، اف‌سی کلن، فوتبال، راین-زیگ-بون، لورکوزن، راین-برگ، راین-ارفت، اوبربرگ، اویشکیرشن-ایفل، سلامت)", "Neueste Meldungen von ksta.de aus einer Rubrik (Politik, Wirtschaft, Sport, Kultur & Medien, Panorama, Köln, Region, 1. FC Köln, Fußball, Rhein-Sieg-Bonn, Leverkusen, Rhein-Berg, Rhein-Erft, Oberberg, Euskirchen-Eifel, Gesundheit)"),
+  "ksta_search_news": ("جست‌وجوی خبرهای ksta.de با کلیدواژه در فیدهای رسمی RSS", "Nachrichtensuche nach Stichwort in den offiziellen RSS-Feeds von ksta.de"),
+  "ksta_by_author": ("تازه‌ترین خبرهای ksta.de از یک نویسنده (فیلد dc:creator فیدها)", "Neueste Meldungen von ksta.de von einem Autor (das dc:creator-Feld der Feeds)"),
+  "ksta_sections": ("بخش‌های ksta.de با آدرس فیدهای رسمی RSS آن‌ها", "Die Rubriken von ksta.de mit ihren offiziellen RSS-Feed-URLs"),
+  "ksta_get_article": ("متن کامل یک مقالهٔ ksta.de (articleBody از JSON-LD؛ پاراگراف‌های <article> رندرشده در سرور به‌عنوان جایگزین)", "Volltext eines Artikels von ksta.de (articleBody aus JSON-LD; serverseitig gerenderte <article>-Absätze als Fallback)"),
+  "ksta_health": ("بررسی دسترسی فید RSS سایت ksta.de", "Erreichbarkeitsprüfung des RSS-Feeds von ksta.de"),
+ }},
+"derwesten-mcp": {
+ "desc_fa": "derwesten.de — «در وستن»، برند خبری دیجیتال فونکه برای نوردراین-وستفالن و روهر، خانهٔ آنلاین WAZ (بدون کلید): تازه‌ترین خبرها، خبرها بر اساس موضوع، جست‌وجوی کلیدواژه، خبرها بر اساس نویسنده، فهرست موضوع‌ها و متن کامل مقالات.",
+ "desc_de": "derwesten.de — DER WESTEN, Funkes digitale Nachrichtenmarke für NRW und das Ruhrgebiet, das Online-Zuhause der WAZ (kein Schlüssel): neueste Meldungen, Nachrichten nach Thema, Stichwortsuche, Nachrichten nach Autor, Themenverzeichnis und Artikeltexte.",
+ "tools": {
+  "derwesten_latest": ("تازه‌ترین خبرهای derwesten.de، جدیدترین اول", "Neueste Meldungen von derwesten.de, neueste zuerst"),
+  "derwesten_by_topic": ("تازه‌ترین خبرهای derwesten.de دربارهٔ یک موضوع (سیاست، منطقه، BVB، شالکه، مصرف‌کننده، تخفیف‌ها و…)", "Neueste Meldungen von derwesten.de zu einem Thema (Politik, Region, BVB, S04, Verbraucher, Deals, ...)"),
+  "derwesten_search_news": ("جست‌وجوی خبرهای derwesten.de با کلیدواژه در فید رسمی RSS", "Nachrichtensuche nach Stichwort im offiziellen RSS-Feed von derwesten.de"),
+  "derwesten_by_author": ("تازه‌ترین خبرهای derwesten.de از یک نویسنده (فیلد dc:creator فید)", "Neueste Meldungen von derwesten.de von einem Autor (das dc:creator-Feld des Feeds)"),
+  "derwesten_topics": ("موضوع‌های derwesten.de با تعداد موردها", "Die Themen von derwesten.de mit Anzahl der Einträge"),
+  "derwesten_get_article": ("متن کامل یک مقالهٔ derwesten.de (پاراگراف‌های <article> رندرشده در سرور)", "Volltext eines Artikels von derwesten.de (serverseitig gerenderte <article>-Absätze)"),
+  "derwesten_health": ("بررسی دسترسی فید RSS سایت derwesten.de", "Erreichbarkeitsprüfung des RSS-Feeds von derwesten.de"),
+ }},
+"freiepresse-mcp": {
+ "desc_fa": "freiepresse.de — «فرایه پرسه»، بزرگ‌ترین روزنامهٔ روزانهٔ شرق آلمان برای کمنیتس، ارتس‌گبیرگه، میتل‌زاکسن، فوگتلاند و تسویکاو (بدون کلید): تازه‌ترین خبرها، خبرها بر اساس بخش و شهر، جست‌وجوی کلیدواژه، خبرها بر اساس نویسنده، فهرست موضوع‌ها و متن مقالات (مقاله‌های پولی فقط نمونهٔ منتشرشده را برمی‌گردانند).",
+ "desc_de": "freiepresse.de — Freie Presse, die größte Tageszeitung Ostdeutschlands für Chemnitz, das Erzgebirge, Mittelsachsen, das Vogtland und Zwickau (kein Schlüssel): neueste Meldungen, Nachrichten nach Ressort und Stadt, Stichwortsuche, Nachrichten nach Autor, Themenverzeichnis und Artikeltexte (kostenpflichtige Artikel nur als Leseprobe).",
+ "tools": {
+  "freiepresse_latest": ("تازه‌ترین خبرهای freiepresse.de، جدیدترین اول", "Neueste Meldungen von freiepresse.de, neueste zuerst"),
+  "freiepresse_by_section": ("تازه‌ترین خبرهای freiepresse.de از یک بخش (کمنیتس، ارتس‌گبیرگه، فوگتلاند، ورزش، فرهنگ، آلمان و…)", "Neueste Meldungen von freiepresse.de aus einem Ressort (Chemnitz, Erzgebirge, Vogtland, Sport, Kultur, Deutschland, ...)"),
+  "freiepresse_by_city": ("تازه‌ترین خبرهای freiepresse.de دربارهٔ یک شهر (کمنیتس، فرایبرگ، فلوها، پلاوئن، تسویکاو و…)", "Neueste Meldungen von freiepresse.de zu einer Stadt (Chemnitz, Freiberg, Flöha, Plauen, Zwickau, ...)"),
+  "freiepresse_search_news": ("جست‌وجوی خبرهای freiepresse.de با کلیدواژه در فید رسمی Atom", "Nachrichtensuche nach Stichwort im offiziellen Atom-Feed von freiepresse.de"),
+  "freiepresse_by_author": ("تازه‌ترین خبرهای freiepresse.de از یک نویسنده (فیلد نویسندهٔ Atom)", "Neueste Meldungen von freiepresse.de von einem Autor (das Atom-Autorfeld)"),
+  "freiepresse_topics": ("شهرها/موضوع‌های freiepresse.de با تعداد موردها، به‌همراه ۱۴ فید بخشی", "Die Städte/Themen von freiepresse.de mit Anzahl der Einträge, plus die 14 Ressort-Feeds"),
+  "freiepresse_get_article": ("متن یک مقالهٔ freiepresse.de (متن کامل در مقاله‌های رایگان؛ فقط نمونهٔ منتشرشده در مقاله‌های پولی)", "Text eines Artikels von freiepresse.de (Volltext bei freien Artikeln; nur Leseprobe bei kostenpflichtigen)"),
+  "freiepresse_health": ("بررسی دسترسی فید Atom سایت freiepresse.de", "Erreichbarkeitsprüfung des Atom-Feeds von freiepresse.de"),
  }},
 }
 

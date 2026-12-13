@@ -1,6 +1,6 @@
 # Germany MCP — full catalog
 
-Generated 2026-12-12T10:29:42Z. 51 read-only MCP servers (283 tools) for German web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-12-13T10:29:47Z. 52 read-only MCP servers (291 tools) for German web services. Every server runs locally with uvx, no API key, no account.
 
 ## bundesliga-mcp
 
@@ -845,3 +845,22 @@ freiepresse.de — Freie Presse, East Germany's largest daily newspaper for Chem
   - `freiepresse_topics`: The freiepresse.de cities/topics with their item counts, plus the 14 section feeds
   - `freiepresse_get_article`: Text of a freiepresse.de article (full body on free pieces; published sample only on paywalled ones)
   - `freiepresse_health`: Reachability probe of the freiepresse.de Atom feed
+
+## westfaelischer-anzeiger-mcp
+
+wa.de — Westfälischer Anzeiger, the Hamm regional daily for Hamm, Bönen, Bergkamen, Drensteinfurt and the Hellweg region (no key): latest news, news by section and city, search, news by author, sections directory & article text (registration-walled local pieces return the published sample or teaser only).
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/westfaelischer-anzeiger-mcp
+- PyPI: https://pypi.org/project/westfaelischer-anzeiger-mcp/
+- Install: `claude mcp add --transport stdio --scope user westfaelischer-anzeiger -- uvx westfaelischer-anzeiger-mcp`
+- Tools (8):
+
+  - `wa_latest`: Latest wa.de news, newest first
+  - `wa_by_section`: Latest wa.de news from one section feed (Politik, Lokales, Sport, Nordrhein-Westfalen, Hamm, Kultur, ...)
+  - `wa_by_city`: Latest wa.de news about one city/place (Hamm, Bönen, Bergkamen, Drensteinfurt, Werne, ...)
+  - `wa_search_news`: Search wa.de news by keyword across the official RSS feeds
+  - `wa_by_author`: Latest wa.de news by one author (the dc:creator field)
+  - `wa_sections`: The 12 wa.de sections with their official RSS feed URLs
+  - `wa_get_article`: Text of a wa.de article (full body on free pieces; published sample or teaser only on registration-walled local ones)
+  - `wa_health`: Reachability probe of the wa.de RSS feed

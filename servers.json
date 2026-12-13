@@ -1643,6 +1643,48 @@
      "summary": "Reachability probe of the freiepresse.de Atom feed"
     }
    ]
+  },
+  {
+   "description": "wa.de — Westfälischer Anzeiger, the Hamm regional daily for Hamm, Bönen, Bergkamen, Drensteinfurt and the Hellweg region (no key): latest news, news by section and city, search, news by author, sections directory & article text (registration-walled local pieces return the published sample or teaser only).",
+   "name": "westfaelischer-anzeiger-mcp",
+   "pypi": "westfaelischer-anzeiger-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/westfaelischer-anzeiger-mcp",
+   "title": "wa.de — latest news, sections, cities, search, authors & article text",
+   "title_de": "wa.de — neueste Meldungen, Ressorts, Städte, Suche, Autoren & Artikeltexte",
+   "tools": [
+    {
+     "name": "wa_latest",
+     "summary": "Latest wa.de news, newest first"
+    },
+    {
+     "name": "wa_by_section",
+     "summary": "Latest wa.de news from one section feed (Politik, Lokales, Sport, Nordrhein-Westfalen, Hamm, Kultur, ...)"
+    },
+    {
+     "name": "wa_by_city",
+     "summary": "Latest wa.de news about one city/place (Hamm, Bönen, Bergkamen, Drensteinfurt, Werne, ...)"
+    },
+    {
+     "name": "wa_search_news",
+     "summary": "Search wa.de news by keyword across the official RSS feeds"
+    },
+    {
+     "name": "wa_by_author",
+     "summary": "Latest wa.de news by one author (the dc:creator field)"
+    },
+    {
+     "name": "wa_sections",
+     "summary": "The 12 wa.de sections with their official RSS feed URLs"
+    },
+    {
+     "name": "wa_get_article",
+     "summary": "Text of a wa.de article (full body on free pieces; published sample or teaser only on registration-walled local ones)"
+    },
+    {
+     "name": "wa_health",
+     "summary": "Reachability probe of the wa.de RSS feed"
+    }
+   ]
   }
  ]
 }

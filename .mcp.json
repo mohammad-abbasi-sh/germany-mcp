@@ -305,6 +305,12 @@
       "args": [
         "freiepresse-mcp"
       ]
+    },
+    "westfaelischer-anzeiger": {
+      "command": "uvx",
+      "args": [
+        "westfaelischer-anzeiger-mcp"
+      ]
     }
   }
 }

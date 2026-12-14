@@ -1685,6 +1685,44 @@
      "summary": "Reachability probe of the wa.de RSS feed"
     }
    ]
+  },
+  {
+   "description": "4P.de (formerly 4Players) — Germany's video-game magazine (no key): latest gaming news and tests, news by category/platform/game, keyword search, news by author, categories directory & full article text (multi-page tests merged, with review ratings).",
+   "name": "4players-mcp",
+   "pypi": "4players-mcp",
+   "repository": "https://github.com/mohammad-abbasi-sh/4players-mcp",
+   "title": "4P.de — gaming news, tests, categories, search, authors & article text with ratings",
+   "title_de": "4P.de — Spiele-News, Tests, Kategorien, Suche, Autoren & Artikeltexte mit Wertungen",
+   "tools": [
+    {
+     "name": "fourp_latest",
+     "summary": "Latest 4P.de gaming news/tests/specials, newest first"
+    },
+    {
+     "name": "fourp_by_category",
+     "summary": "Latest 4P.de articles by category, platform, genre or game (PlayStation5, PC-CDROM, Rollenspiel, GTA 6, ...)"
+    },
+    {
+     "name": "fourp_search",
+     "summary": "Search 4P.de articles by keyword via the official WordPress search feed"
+    },
+    {
+     "name": "fourp_by_author",
+     "summary": "Latest 4P.de articles by one author (the dc:creator field)"
+    },
+    {
+     "name": "fourp_categories",
+     "summary": "The 4P.de categories/platforms/genres/games with article counts"
+    },
+    {
+     "name": "fourp_get_article",
+     "summary": "Full text of a 4P.de article (multi-page tests merged, with review ratings per platform)"
+    },
+    {
+     "name": "fourp_health",
+     "summary": "Reachability probe of the 4P.de RSS feed"
+    }
+   ]
   }
  ]
 }

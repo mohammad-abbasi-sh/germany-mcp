@@ -311,6 +311,12 @@
       "args": [
         "westfaelischer-anzeiger-mcp"
       ]
+    },
+    "4players": {
+      "command": "uvx",
+      "args": [
+        "4players-mcp"
+      ]
     }
   }
 }

@@ -1,6 +1,6 @@
 # Germany MCP — full catalog
 
-Generated 2026-12-13T10:29:47Z. 52 read-only MCP servers (291 tools) for German web services. Every server runs locally with uvx, no API key, no account.
+Generated 2026-12-14T10:35:58Z. 53 read-only MCP servers (298 tools) for German web services. Every server runs locally with uvx, no API key, no account.
 
 ## bundesliga-mcp
 
@@ -864,3 +864,21 @@ wa.de — Westfälischer Anzeiger, the Hamm regional daily for Hamm, Bönen, Ber
   - `wa_sections`: The 12 wa.de sections with their official RSS feed URLs
   - `wa_get_article`: Text of a wa.de article (full body on free pieces; published sample or teaser only on registration-walled local ones)
   - `wa_health`: Reachability probe of the wa.de RSS feed
+
+## 4players-mcp
+
+4P.de (formerly 4Players) — Germany's video-game magazine (no key): latest gaming news and tests, news by category/platform/game, keyword search, news by author, categories directory & full article text (multi-page tests merged, with review ratings).
+
+- Category: news
+- Repository: https://github.com/mohammad-abbasi-sh/4players-mcp
+- PyPI: https://pypi.org/project/4players-mcp/
+- Install: `claude mcp add --transport stdio --scope user 4players -- uvx 4players-mcp`
+- Tools (7):
+
+  - `fourp_latest`: Latest 4P.de gaming news/tests/specials, newest first
+  - `fourp_by_category`: Latest 4P.de articles by category, platform, genre or game (PlayStation5, PC-CDROM, Rollenspiel, GTA 6, ...)
+  - `fourp_search`: Search 4P.de articles by keyword via the official WordPress search feed
+  - `fourp_by_author`: Latest 4P.de articles by one author (the dc:creator field)
+  - `fourp_categories`: The 4P.de categories/platforms/genres/games with article counts
+  - `fourp_get_article`: Full text of a 4P.de article (multi-page tests merged, with review ratings per platform)
+  - `fourp_health`: Reachability probe of the 4P.de RSS feed

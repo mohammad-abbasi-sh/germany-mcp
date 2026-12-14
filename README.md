@@ -63,8 +63,9 @@ Agents can't use what they can't reach. This catalog gives AI agents live access
 | [derwesten-mcp](https://github.com/mohammad-abbasi-sh/derwesten-mcp) | derwesten.de — DER WESTEN, Funke's digital news brand for NRW and the Ruhr, the online home of the WAZ: latest news, news by topic, search, news by author & article text | 7 | `uvx derwesten-mcp==0.1.0` |
 | [freiepresse-mcp](https://github.com/mohammad-abbasi-sh/freiepresse-mcp) | freiepresse.de — Freie Presse, East Germany's largest daily newspaper (Chemnitz, Erzgebirge, Vogtland, Zwickau): latest news, news by section and city, search, news by author & article text | 8 | `uvx freiepresse-mcp==0.1.0` |
 | [westfaelischer-anzeiger-mcp](https://github.com/mohammad-abbasi-sh/westfaelischer-anzeiger-mcp) | wa.de — Westfälischer Anzeiger, the Hamm regional daily (Hamm, Bönen, Bergkamen, Drensteinfurt): latest news, news by section and city, search, news by author & article text | 8 | `uvx westfaelischer-anzeiger-mcp==0.1.0` |
+| [4players-mcp](https://github.com/mohammad-abbasi-sh/4players-mcp) | 4p.de — 4P (formerly 4Players), Germany's video-game magazine: latest gaming news and tests, news by category/platform/game, search, news by author & article text with review ratings | 7 | `uvx 4players-mcp==0.1.0` |
 
-*One new server every day. Each server ships with tests, fixtures and trilingual docs. 52 servers live — and the queue keeps growing (see the build queue).*
+*One new server every day. Each server ships with tests, fixtures and trilingual docs. 53 servers live — and the queue keeps growing (see the build queue).*
 
 ## For AI agents
 
